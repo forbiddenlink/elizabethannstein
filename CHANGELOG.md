@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.12.4](https://github.com/forbiddenlink/elizabethannstein/compare/v1.12.3...v1.12.4) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update non-major (automerge) ([#233](https://github.com/forbiddenlink/elizabethannstein/issues/233)) ([e7b9850](https://github.com/forbiddenlink/elizabethannstein/commit/e7b98505f3c6854203a7213d9d0c44c6a695d61b))
+
 ## [1.12.3](https://github.com/forbiddenlink/elizabethannstein/compare/v1.12.2...v1.12.3) (2026-11-18)
 
 
