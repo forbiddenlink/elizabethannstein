@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.12.5](https://github.com/forbiddenlink/elizabethannstein/compare/v1.12.4...v1.12.5) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** override transitive glob 14.0.x to 14.0.6 or later ([#235](https://github.com/forbiddenlink/elizabethannstein/issues/235)) ([9f9c0db](https://github.com/forbiddenlink/elizabethannstein/commit/9f9c0db0e20360af0fa4619dc4e7667896d59a17))
+
 ## [1.12.4](https://github.com/forbiddenlink/elizabethannstein/compare/v1.12.3...v1.12.4) (2026-12-01)
 
 
