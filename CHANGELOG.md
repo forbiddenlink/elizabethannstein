@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.12.6](https://github.com/forbiddenlink/elizabethannstein/compare/v1.12.5...v1.12.6) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** patch transitive minimatch ([#237](https://github.com/forbiddenlink/elizabethannstein/issues/237)) ([b3a5a7f](https://github.com/forbiddenlink/elizabethannstein/commit/b3a5a7fde53cd58c8196d068a344911a10f317e3))
+
 ## [1.12.5](https://github.com/forbiddenlink/elizabethannstein/compare/v1.12.4...v1.12.5) (2026-12-01)
 
 
