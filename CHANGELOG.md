@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.12.8](https://github.com/forbiddenlink/elizabethannstein/compare/v1.12.7...v1.12.8) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** raise cross-spawn floor to 7.1.1 for GHSA-w3gc-668g-rf8f ([#241](https://github.com/forbiddenlink/elizabethannstein/issues/241)) ([cc88f62](https://github.com/forbiddenlink/elizabethannstein/commit/cc88f6292a69587a7afd62887b4f92c33a1c6859))
+
 ## [1.12.7](https://github.com/forbiddenlink/elizabethannstein/compare/v1.12.6...v1.12.7) (2026-12-06)
 
 
