@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.12.7](https://github.com/forbiddenlink/elizabethannstein/compare/v1.12.6...v1.12.7) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** raise cross-spawn floor for GHSA-ghv9-86vm-4v8m ([#239](https://github.com/forbiddenlink/elizabethannstein/issues/239)) ([b06e3d4](https://github.com/forbiddenlink/elizabethannstein/commit/b06e3d401f45906c555fe213b30b67323c4f3f23))
+
 ## [1.12.6](https://github.com/forbiddenlink/elizabethannstein/compare/v1.12.5...v1.12.6) (2026-12-02)
 
 
