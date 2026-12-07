@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.12.9](https://github.com/forbiddenlink/elizabethannstein/compare/v1.12.8...v1.12.9) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** raise terser override floor to the patched release ([#245](https://github.com/forbiddenlink/elizabethannstein/issues/245)) ([865b4e1](https://github.com/forbiddenlink/elizabethannstein/commit/865b4e1ef290e9a770332bd6ae6b4c88da7e6725))
+* **release:** request workflows permission on the release app token ([#243](https://github.com/forbiddenlink/elizabethannstein/issues/243)) ([717538c](https://github.com/forbiddenlink/elizabethannstein/commit/717538ca42c9bf6bd3a7814399c1270c776bb18b))
+
 ## [1.12.8](https://github.com/forbiddenlink/elizabethannstein/compare/v1.12.7...v1.12.8) (2026-12-06)
 
 
