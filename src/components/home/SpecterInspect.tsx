@@ -138,7 +138,8 @@ export function SpecterInspect({ headingLevel = 2 }: Readonly<{ headingLevel?: 2
       }}
       source={
         <>
-          Real output from Specter {C.specterVersion}, run {formatDay(SPECTER_SOURCE.capturedAt)}.{' '}
+          Real output from Specter {C.specterVersion} on the main branch, run{' '}
+          {formatDay(SPECTER_SOURCE.capturedAt)}.{' '}
           <a href={SPECTER_SOURCE.repo} target="_blank" rel="noreferrer">
             Specter on GitHub
           </a>
