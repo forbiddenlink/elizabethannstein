@@ -1,5 +1,22 @@
 # Changelog
 
+## [1.13.0](https://github.com/forbiddenlink/elizabethannstein/compare/v1.12.10...v1.13.0) (2026-12-08)
+
+
+### Features
+
+* **portfolio:** add five products, fix counts, home, project and explore pages ([#248](https://github.com/forbiddenlink/elizabethannstein/issues/248)) ([96fb09c](https://github.com/forbiddenlink/elizabethannstein/commit/96fb09cb7dc2003c01853b12d3b77ce05e53a21b))
+* **ui:** design polish pass for work archive, home ledger and case-study actions ([#251](https://github.com/forbiddenlink/elizabethannstein/issues/251)) ([31d1432](https://github.com/forbiddenlink/elizabethannstein/commit/31d143269789f0d28735853d3484b08edd2ee85b))
+
+
+### Bug Fixes
+
+* **copy:** replace three generic lines with Liz's own wording ([#255](https://github.com/forbiddenlink/elizabethannstein/issues/255)) ([c0d6f90](https://github.com/forbiddenlink/elizabethannstein/commit/c0d6f90d017cd78448028a81e5cc372720f90fdb))
+* **copy:** say intern on the Rocket Park card ([#254](https://github.com/forbiddenlink/elizabethannstein/issues/254)) ([d32dd6b](https://github.com/forbiddenlink/elizabethannstein/commit/d32dd6b46422626ed4b486304586c587851167c0))
+* **copy:** show current roles as 2025 to now ([#256](https://github.com/forbiddenlink/elizabethannstein/issues/256)) ([f9b28da](https://github.com/forbiddenlink/elizabethannstein/commit/f9b28dae07a8c2970a800f34f255938123181350))
+* **copy:** stale and conflicting claims from a full site walk ([#253](https://github.com/forbiddenlink/elizabethannstein/issues/253)) ([cbc179c](https://github.com/forbiddenlink/elizabethannstein/commit/cbc179c0970db382cbd6e417ebf5e12c173025b1))
+* **resume:** match the site on who built the CRC platform ([#252](https://github.com/forbiddenlink/elizabethannstein/issues/252)) ([d2842a1](https://github.com/forbiddenlink/elizabethannstein/commit/d2842a16368c17189dbc9002c2491f9104fefa07))
+
 ## [1.12.10](https://github.com/forbiddenlink/elizabethannstein/compare/v1.12.9...v1.12.10) (2026-12-08)
 
 
