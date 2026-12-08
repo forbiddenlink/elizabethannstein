@@ -160,6 +160,11 @@
   border-radius: 50%;
 }
 
+/* the preview button only exists on a phone */
+.showAll {
+  display: none;
+}
+
 /* --- archive table ------------------------------------------------------------ */
 .archive {
   width: 100%;
@@ -262,10 +267,15 @@
   .field input {
     width: 100%;
   }
+  /* sort and the shown-count share a line instead of costing two */
+  .field:has(select) {
+    flex: 1 1 9rem;
+  }
   .count {
-    margin-left: 0;
-    padding: 0;
-    width: 100%;
+    flex: 1 1 6rem;
+    margin: 0;
+    padding: 0 0 0.8rem;
+    text-align: right;
   }
   .archive thead {
     display: none;
@@ -273,8 +283,17 @@
   .archive tr {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
-    padding: 0.9rem 0;
+    padding: 0.8rem 0;
     border-bottom: 1px solid var(--le-rule);
+  }
+  .archive[data-collapsed] tbody tr:nth-child(n + 17) {
+    display: none;
+  }
+  .showAll {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 1.25rem;
   }
   .archive td {
     padding: 0;
@@ -291,11 +310,14 @@
   }
   .desc {
     grid-column: 1 / -1;
-    margin-top: 0.3rem;
+    margin-top: 0.25rem;
+    font-size: 0.9375rem;
+    line-height: 1.45;
   }
   .cat {
     grid-column: 1 / -1;
-    margin-top: 0.35rem;
+    margin-top: 0.3rem;
+    font-size: 0.8125rem;
   }
 }
 
@@ -331,10 +353,12 @@
 .close h2 {
   margin: 0;
   font-family: var(--le-display);
-  font-size: clamp(1.6rem, 3.2vw, 2.4rem);
+  font-size: clamp(1.75rem, 3.4vw, 2.75rem);
   font-weight: 400;
   line-height: 1.1;
   letter-spacing: -0.02em;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .closeActions {
