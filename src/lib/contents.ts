@@ -35,6 +35,26 @@ function isWebUrl(url: string): boolean {
   }
 }
 
+/** Case studies the home page leads with, in reading order. The full list lives at /work. */
+export const HOME_CONTENTS_IDS = [
+  'trace',
+  'timeslip-search',
+  'rocket-vitals',
+  'testimoniq',
+  'every-jot',
+  'specter',
+  'ally-a11y',
+  'personaudit',
+] as const
+
+/** The curated home subset of `rows`, in `HOME_CONTENTS_IDS` order, renumbered from 1. */
+export function curateContents(rows: readonly ContentsRow[]): ContentsRow[] {
+  return HOME_CONTENTS_IDS.flatMap((id) => rows.find((r) => r.id === id) ?? []).map((row, i) => ({
+    ...row,
+    number: i + 1,
+  }))
+}
+
 /**
  * The homepage contents list: shipped (proof-tier, non-archived) projects that already carry
  * a live URL in galaxyData. Order follows the data, so the list cannot drift from /work.

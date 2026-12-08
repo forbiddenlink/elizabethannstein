@@ -132,13 +132,13 @@ export const CASE_STUDIES: ReadonlyMap<string, readonly CaseStudySection[]> = ne
       {
         heading: 'My part',
         paragraphs: [
-          'I have written most of it: 1,120 of its 1,163 commits since February 2026, not counting merges (counted October 21, 2026).',
+          'I have written most of it: 1,314 of its 1,399 commits since February 2026, merges included (counted December 8, 2026).',
         ],
       },
       {
         heading: 'The number on the homepage is a test',
         paragraphs: [
-          'A QA product that overstates its own checks has a credibility problem. The “385+ checks” on the marketing site is generated from the check catalog, and a test fails the build if the two drift apart.',
+          'A QA product that overstates its own checks has a credibility problem. The check count on its marketing site (393 today) is a constant that a test ties to the check catalog, so the site cannot claim more checks than exist. This portfolio copies the number by hand.',
           'A second test ties every catalog entry to an issue the scanner actually emits, so the site cannot advertise a check that never runs.',
         ],
       },

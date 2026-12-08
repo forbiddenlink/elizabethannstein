@@ -56,6 +56,16 @@ export const PROJECT_SCREENSHOTS: Record<string, string> = {
   'critter-vale': '/screenshots/critter-vale.webp',
   'canvas-flow': '/screenshots/canvas-flow.webp',
   'constellation-events': '/screenshots/constellation-events.webp',
+  'every-jot': '/screenshots/every-jot.webp',
+  'bible-atlas': '/screenshots/bible-atlas.webp',
+  goodshape: '/screenshots/goodshape.webp',
+  'ghost-drift': '/screenshots/ghost-drift.webp',
+  remedylog: '/screenshots/remedylog.webp',
+  personaudit: '/screenshots/personaudit.webp',
+  'codecraft-dev': '/screenshots/codecraft-dev.webp',
+  stepfree: '/screenshots/stepfree.webp',
+  'nova-particles': '/screenshots/nova-particles.webp',
+  'guts-and-glory': '/screenshots/guts-and-glory.webp',
 }
 
 /**
@@ -68,33 +78,53 @@ const PROJECT_SCREENSHOT_ALT = {
   'robocollective-ai':
     'RoboCollective.ai home page: a hero reading "Exclusive Brands & Models" over a blurred photo of a four-legged robot, with View our products and Contact Us buttons and a cookie banner.',
   'timeslip-search':
-    'TimeSlip Search home page: a glowing teal and amber title, a tagline about seeing the number one song, movies, prices and headlines from any date, four category cards (Songs, Movies, Prices, Events) and a Staff Picks row.',
+    'TimeSlip Search home page styled as a newspaper masthead: the title "TimeSlip Search" in large serif type and a date field with the placeholder "e.g. March 15, 1987".',
   'finance-quest':
-    'Finance Quest dashboard with a welcome tour dialog open: step 1 of 4, "Ready to Transform Your Financial Future?", and a Next button, over a dimmed navigation bar and hero.',
+    'Finance Quest home page: the heading "Start with your paycheck." beside a sample paystub that ends in a take-home figure of $3,652.',
   stancestream:
-    'StanceStream onboarding dialog on a dark dashboard: step 1 of 5, "Enterprise AI Debate Platform", two stat tiles reading 66.7% Cache Hit Rate and Sub-3s Response, and a Next button.',
+    'StanceStream home page: the heading "Two bots argue. The rope shows who moves." above a stance scale that puts a Senator bot at 0.4 and a Reformer bot at 0.9, with a 0 to 10 slider and a code panel below.',
   explainthiscode:
-    'ExplainThis home page: the heading "Understand Any Code with Personalized Explanations" above a demo panel with a QuickSort code sample beside an AI explanation, with Standard, Beginner and Performance mode tabs.',
+    'ExplainThis home page: the heading "Understand the code. Own the next step." above a code sample on the left and a written explanation on the right, with a Try with Sample Code button.',
   contradictme:
-    'ContradictMe home page: the heading "An AI that disagrees with you", a stats bar, a Try a Demo panel with three example topics, a text field with a Challenge Me button, and topic chips.',
+    'ContradictMe home page on a pale yellow background: the heading "An AI that disagrees with you" above a demo panel on lined notepad paper that sets a sample claim beside a counterargument.',
   'autodocs-ai':
-    'AutomaDocs home page on a dark background: the heading "Code documentation your team can actually trust." beside a product preview showing a documentation map, an Ask the repo answer with cited file paths, and freshness and coverage gauges.',
+    'AutomaDocs home page: the heading "Living docs for your private repo that your coding agent can read." beside a product preview of a code file and a generated function reference.',
   'mcp-server-studio':
     'MCP Studio empty builder: a dark canvas with a "Start Building" prompt on the left and an empty Server Manifest panel with Structure, Test and Code tabs on the right.',
   'hire-ready':
-    'HireReady home page on a dark background: the heading "Interview prep that actually sticks.", a Take a free voice mock button, and a sample feedback card scoring a behavioral answer 3.2 out of 4 with Situation, Task, Action and Result bars.',
+    'HireReady home page on a dark background: the heading "Answer out loud. Get scored on a real rubric." above a sample question and a feedback rubric with Situation, Task, Action and Result rows, with a cookie banner along the bottom.',
   'ucp-guard':
-    'UCP Guard home page: the heading "Keep UCP stores reliable for every AI shopping request" beside a live monitor card with store counts, a P95 latency figure and a row of uptime check bars, plus a cookie banner.',
+    'UCP Guard home page on a dark background: the heading "Know if AI agents can read your store" beside a sample report of pass and fail checks with a score of 65 out of 100.',
   'portfolio-pro':
-    'Portfolio Pro home page: the heading "Portfolio-grade AI. Ship work hiring managers can actually open." beside a sample code artifact for app/api/chat/route.ts, with a cookie banner along the bottom.',
+    'Portfolio Pro home page on a dark background: the heading "Read the code they wrote." above an editor-style panel with a candidate challenge and test results.',
   kindred:
-    'Kindred home page on a dark background: the heading "Your notes, docs, and AI in one workspace." beside a node graph linking pages such as Strategy, Research and Launch plan, with Start for free and Browse templates buttons.',
+    'Kindred home page on a dark background: the heading "Think in networks, not folders." with the word "networks" in orange italic, beside a constellation of linked notes.',
   reprise:
-    'RepRise home page: a hero reading "Find Your Perfect Trainer" over a beach photo of two people in plank position, with Start Matching and Explore Trainers buttons.',
+    'RepRise home page: the heading "Find Your Perfect Trainer" with Start Matching and Explore Trainers buttons, above a comparison of goals, style, personality and schedule sliders.',
   mythos:
-    'Mythos Atlas home page: the title "Mythos Atlas" in gold serif capitals over a photo of Greek temple columns, with Explore Mythologies and Meet the Gods buttons and a quotation box.',
+    'Mythos Atlas home page on a dark background: the title "Mythos Atlas" in gold serif capitals beside a photo of a bronze statue of a dancing figure in a ring of flames, with a cookie preferences box at the bottom.',
   'plant-therapy':
-    'Plant Therapy home page: the heading "The science of plant-based wellness." over a faded photo of a garden trowel and a ceramic planter, with Read the Research and Browse Articles buttons.',
+    'Plant Therapy home page: the heading "The science of plant-based wellness." beside intro text and two buttons, above a table of research articles with title, author and reading-time columns.',
+  personaudit:
+    'Personaudit home page: the heading "See where a first-time visitor gets stuck on your site." beside a form with a site URL field and a Grade this site button, above a sample persona replay about applying a coupon code.',
+  'codecraft-dev':
+    'CodeCraft home page over a starfield: a left panel for work order 01, "Build a Header", with three objectives and Start coding and Check solution buttons, and a "Welcome to CodeCraft" dialog, step 1 of 7, at the bottom.',
+  stepfree:
+    'StepFree home page: the heading "The NYC subway without stairs." above an example route from 1 Av to Lorimer St with an elevator status for each station.',
+  'nova-particles':
+    'Nova particle engine on a dark background: a 3D grid canvas, a preset list on the left starting with Default, Fireworks, Nebula and Lightning, and gravity, drag, wind and vortex sliders on the right.',
+  'guts-and-glory':
+    'Gut & Glory home page: the title "Gut & Glory", the line "The conflict-free meal planner for households with complex dietary needs.", the slogan "One meal. Two diets. No drama.", and a Set up household profiles section.',
+  'every-jot':
+    'Every Jot welcome page on a cream background: the heading "Read the Bible with the Hebrew and Greek beside you." with a Try a short reading button, beside a card showing Psalm 23:1 in the King James Version, above the verse of the day.',
+  'bible-atlas':
+    'Bible Atlas: a map of the Near East dotted with place markers and clusters, with a "Begin anywhere" list of the most-mentioned places on the left, Jerusalem first at 955 verses, and a legend for how sure each location is.',
+  goodshape:
+    'GoodShape home page: the heading "Know what\'s due before it costs you." beside a sketch of a furnace filter with the note "Swap by Dec 22", above a short list of dated chores.',
+  'ghost-drift':
+    'Ghost Drift mid-race on a dark neon track: a daily medal panel with gold, silver and bronze times, a ghost ladder of four bot times, a lap timer, a speedometer, a mini-map and the controls hint along the bottom.',
+  remedylog:
+    'RemedyLog home page: the heading "Your accessibility work, on the record." with Scan a page free and Explore the sample ledger buttons, beside a numbered sample ledger of logged violations and fixes.',
 } satisfies Record<string, string>
 
 export function getProjectScreenshot(projectId: string): string | undefined {

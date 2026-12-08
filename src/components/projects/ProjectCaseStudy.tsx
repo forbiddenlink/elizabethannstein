@@ -240,7 +240,11 @@ export function ProjectCaseStudy({ project }: ProjectCaseStudyProps) {
           )}
         </div>
 
-        <div className={styles.aside} data-stretch={Diagram || !screenshotPath ? '' : undefined}>
+        <div
+          className={styles.aside}
+          data-stretch={Diagram || !screenshotPath ? '' : undefined}
+          data-shot={!Diagram && screenshotPath ? '' : undefined}
+        >
           <figure className="ePlate ePlateColor">
             {Diagram ? (
               <Diagram />

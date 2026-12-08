@@ -2,6 +2,7 @@
 
 import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowRight } from 'lucide-react'
+import Image from 'next/image'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { getProjectById } from '@/lib/galaxyData'
@@ -63,10 +64,23 @@ export function Entrance() {
           transition={{ duration: reducedMotion ? 0.15 : 0.9, ease: [0.22, 1, 0.36, 1] }}
           className="fixed inset-0 z-[100] flex flex-col items-center overflow-y-auto bg-black"
         >
+          {/* Still captured from the live scene, so the page is never a bare black screen. */}
+          <Image
+            src="/screenshots/explore-scene.webp"
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover opacity-45"
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/70 via-black/35 to-black/80"
+          />
           <div className="relative z-10 mx-auto flex min-h-full w-full max-w-xl shrink-0 flex-col items-center justify-center gap-6 px-6 py-10 text-center">
             <motion.h1
               {...fade(0.1)}
-              className="text-4xl font-bold tracking-tight text-white sm:text-6xl"
+              className="font-[family-name:var(--font-display)] text-5xl font-normal tracking-tight text-white sm:text-7xl"
             >
               Elizabeth Stein
             </motion.h1>

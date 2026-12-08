@@ -7,7 +7,7 @@ import { SiteFooter } from '@/components/ui/SiteFooter'
 import { SiteHeader } from '@/components/ui/SiteHeader'
 import { AUTOMADOCS_CAPTURE } from '@/lib/automadocsCapture'
 import { CONTACT, STATS } from '@/lib/constants'
-import type { ContentsRow } from '@/lib/contents'
+import { type ContentsRow, curateContents } from '@/lib/contents'
 import {
   hostOf,
   type LedgerPhase,
@@ -296,7 +296,7 @@ export function LiveSystemsIndex({
           </section>
         </div>
 
-        <ContentsList rows={contents} />
+        <ContentsList rows={curateContents(contents)} total={contents.length} allHref="/work" />
 
         <div className={styles.wrap}>
           <section className={styles.demoBand} aria-label="Working demos">
@@ -327,14 +327,14 @@ export function LiveSystemsIndex({
               </p>
             </div>
             <ol className={styles.features}>
-              {FEATURED.map((f, i) => (
+              {FEATURED.map((f) => (
                 <li key={f.id}>
                   <Link href={`/work/${f.id}`} className={styles.feature}>
                     <ProjectPlate
                       flagship={f}
                       project={featuredProjects[f.id]}
                       sizes="(max-width: 960px) 100vw, 640px"
-                      priority={i === 0}
+                      priority
                     />
                     <div className={styles.featureText}>
                       <p className={styles.who}>{whoLine(f)}</p>

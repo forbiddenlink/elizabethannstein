@@ -254,3 +254,18 @@
 .aside[data-stretch] :global(.eTypeplate) {
   justify-content: center;
 }
+
+/* A screenshot is wider than tall, so beside the taller facts column it leaves a ~300px void
+   below. At desktop width the facts take a row of their own and the screenshot runs full width
+   under them, cropped from the top of the page at 2:1. */
+@media (min-width: 961px) {
+  .spread:has(.aside[data-shot]) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .aside[data-shot] {
+    position: static;
+  }
+  .aside[data-shot] :global(.ePlateImg) {
+    aspect-ratio: 2 / 1;
+  }
+}

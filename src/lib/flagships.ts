@@ -87,7 +87,7 @@ export const FLAGSHIPS: Flagship[] = [
       },
       {
         heading: 'Rocket Vitals',
-        body: 'A scanner that crawls a site and runs 385+ checks across accessibility, performance, SEO, security and more. It is what I work on now.',
+        body: 'A scanner that crawls a site and runs 393 checks across accessibility, performance, SEO, security and more. It is what I work on now.',
       },
       {
         heading: 'Tooling',
@@ -96,7 +96,7 @@ export const FLAGSHIPS: Flagship[] = [
     ],
     metrics: [
       { value: '11', label: 'Client sites' },
-      { value: '385+', label: 'QA checks in Rocket Vitals' },
+      { value: '393', label: 'QA checks in Rocket Vitals' },
     ],
     links: [{ label: 'Rocket Vitals', href: 'https://rocketvitals.com', external: true }],
   },

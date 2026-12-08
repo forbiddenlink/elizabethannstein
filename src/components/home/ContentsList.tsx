@@ -15,7 +15,17 @@ import styles from './ContentsList.module.css'
  * lost. Row numbers are hidden while a filter is on, because the surviving rows would
  * otherwise read 03, 07, 12 as if numbers were missing.
  */
-export function ContentsList({ rows }: Readonly<{ rows: readonly ContentsRow[] }>) {
+export function ContentsList({
+  rows,
+  total,
+  allHref,
+}: Readonly<{
+  rows: readonly ContentsRow[]
+  /** Size of the full catalogue when `rows` is a curated subset. */
+  total?: number
+  /** Where the full list lives. Setting it turns off the filter, which only makes sense on a full list. */
+  allHref?: string
+}>) {
   const [enhanced, setEnhanced] = useState(false)
   const [active, setActive] = useState<string | null>(null)
   useEffect(() => setEnhanced(true), [])
@@ -35,9 +45,16 @@ export function ContentsList({ rows }: Readonly<{ rows: readonly ContentsRow[] }
             </span>
             Contents
           </h2>
-          <p>{rows.length} shipped projects with a live site</p>
+          {allHref && total ? (
+            <p>
+              {rows.length} of {total} shipped projects with a live site.{' '}
+              <Link href={allHref}>See all {total} in Work</Link>
+            </p>
+          ) : (
+            <p>{rows.length} shipped projects with a live site</p>
+          )}
         </div>
-        {enhanced && filters.length > 1 ? (
+        {enhanced && !allHref && filters.length > 1 ? (
           <fieldset className={styles.filters}>
             <legend className={styles.legend}>Filter projects by type</legend>
             <button
@@ -61,7 +78,7 @@ export function ContentsList({ rows }: Readonly<{ rows: readonly ContentsRow[] }
             ))}
           </fieldset>
         ) : null}
-        {enhanced ? (
+        {enhanced && !allHref ? (
           <p className={styles.status} role="status">
             {status}
           </p>
