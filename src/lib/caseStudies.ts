@@ -131,9 +131,7 @@ export const CASE_STUDIES: ReadonlyMap<string, readonly CaseStudySection[]> = ne
     [
       {
         heading: 'My part',
-        paragraphs: [
-          'I have written most of it: 1,314 of its 1,399 commits since February 2026, merges included (counted December 8, 2026).',
-        ],
+        paragraphs: ['I have written most of its code since February 2026.'],
       },
       {
         heading: 'The number on the homepage is a test',

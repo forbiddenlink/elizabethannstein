@@ -2,7 +2,6 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { buildContents } from '@/lib/contents'
-import { staticStatus } from '@/lib/flagshipDisplay'
 import { FLAGSHIPS } from '@/lib/flagships'
 import { allProjects } from '@/lib/galaxyData'
 
@@ -10,12 +9,14 @@ const TRACE_WINNERS =
   'https://dev.to/devteam/congrats-to-the-github-finish-up-a-thon-challenge-winners-1k0h'
 
 describe('public claims match what is verifiably true', () => {
-  it('shows Craft CMS client sites as past work, not in production', () => {
-    const craft = FLAGSHIPS.find((f) => f.id === 'rocketpark-craft-ecosystem')
-    expect(craft).toBeDefined()
-    if (!craft) return
-    expect(staticStatus(craft).label).toBe('Worked on')
-    expect(staticStatus(craft).detail).toBe('2025-26')
+  it('shows Rocket Park as current work, with Craft client sites in the past tense', () => {
+    const rp = FLAGSHIPS.find((f) => f.id === 'rocketpark-craft-ecosystem')
+    expect(rp).toBeDefined()
+    if (!rp) return
+    expect(rp.status).toBe('live')
+    expect(rp.statusUrl).toBe('https://rocketvitals.com')
+    const sites = rp.cases.find((c) => c.heading === 'Client sites')?.body ?? ''
+    expect(sites).toMatch(/^I worked on/)
   })
 
   it('does not say the security platform has a single developer for the whole build', () => {

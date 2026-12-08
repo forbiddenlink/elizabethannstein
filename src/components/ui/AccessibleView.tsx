@@ -1,6 +1,6 @@
 'use client'
 
-import { motion } from 'framer-motion'
+import { motion, useReducedMotion } from 'framer-motion'
 import { ChevronRight, ExternalLink, Eye, EyeOff } from 'lucide-react'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
@@ -73,6 +73,7 @@ export function AccessibleViewToggle({
 
 // Full accessible view — proof catalog by default (matches /work)
 export function AccessibleView() {
+  const reduceMotion = useReducedMotion()
   const proofGalaxies = filterGalaxiesByCatalog(galaxies, 'proof')
 
   return (
@@ -167,10 +168,10 @@ export function AccessibleView() {
               {galaxy.projects.map((project, index) => (
                 <motion.article
                   key={project.id}
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={reduceMotion ? false : { opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: '-50px' }}
-                  transition={{ delay: index * 0.05 }}
+                  transition={{ delay: Math.min(index % 3, 2) * 0.05 }}
                   className="group p-4 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/20 transition-colors"
                 >
                   <div className="flex items-start justify-between gap-2 mb-2">

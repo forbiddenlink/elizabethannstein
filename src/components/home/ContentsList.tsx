@@ -48,7 +48,7 @@ export function ContentsList({
           {allHref && total ? (
             <p>
               {rows.length} of {total} shipped projects with a live site.{' '}
-              <Link href={allHref}>See all {total} in Work</Link>
+              <Link href={allHref}>See every project in Work</Link>
             </p>
           ) : (
             <p>{rows.length} shipped projects with a live site</p>
