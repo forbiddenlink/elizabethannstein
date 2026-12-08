@@ -107,7 +107,7 @@ export const galaxies: Galaxy[] = [
         links: {},
         status: 'live',
         featured: true,
-        dateRange: '2025-2026',
+        dateRange: '2025 to now',
         solution:
           'Twelve implementation phases on Dynamics 365, Power Platform and Dataverse, with a Next.js front end.',
         impact:
@@ -128,7 +128,7 @@ export const galaxies: Galaxy[] = [
         galaxy: 'enterprise',
         status: 'live',
         featured: true,
-        dateRange: '2025-2026',
+        dateRange: '2025 to now',
         solution:
           'Next.js 16 App Router on Vercel, with Drizzle and Neon Postgres for data and Better Auth for sign-in.',
         impact: 'In production on Vercel.',
@@ -146,7 +146,7 @@ export const galaxies: Galaxy[] = [
         size: 'large',
         galaxy: 'enterprise',
         featured: true,
-        dateRange: '2025-2026',
+        dateRange: '2025 to now',
         challenge:
           'Keeping 11 client sites on current Craft versions and plugins without breaking them.',
         solution:
@@ -1336,7 +1336,7 @@ export const galaxies: Galaxy[] = [
         galaxy: 'devtools',
         links: { live: 'https://rocketvitals.com' },
         featured: false,
-        dateRange: '2025-2026',
+        dateRange: '2025 to now',
         challenge: 'Agencies need QA reports that a client can act on.',
         solution:
           'A crawler with checks for each category, severity scoring, and regression monitoring with thresholds you set, so score drops show up between scans.',
