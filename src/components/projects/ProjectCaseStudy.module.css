@@ -201,6 +201,21 @@
   color: var(--le-ink);
 }
 
+/* Phone: the actions share one edge instead of a full-width primary above two ragged buttons. */
+@media (max-width: 640px) {
+  .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .actions :global(.eBtn) {
+    justify-content: center;
+    text-align: center;
+  }
+  .actions :global(.eLink) {
+    align-self: flex-start;
+  }
+}
+
 @media (max-width: 960px) {
   .spread {
     grid-template-columns: minmax(0, 1fr);
