@@ -47,7 +47,7 @@ export const FLAGSHIPS: Flagship[] = [
     id: 'security-readiness-platform',
     title: 'Security Readiness Platform',
     org: 'Cybersecurity nonprofit · Director of software engineering',
-    years: '2025-26',
+    years: '2025 to now',
     summary:
       'A security-readiness assessment that organizations take and assessors score, live in production on Dynamics 365 with a Next.js front end. I have been its sole developer since June 2026.',
     proof: 'In production',
@@ -74,7 +74,7 @@ export const FLAGSHIPS: Flagship[] = [
     id: 'rocketpark-craft-ecosystem',
     title: 'Rocket Vitals at Rocket Park',
     org: 'Rocket Park, software engineering intern',
-    years: '2025-26',
+    years: '2025 to now',
     summary:
       'As a software engineering intern, I work on Rocket Vitals, the agency’s website QA scanner, and have worked on upgrades across eleven of its Craft CMS client sites.',
     proof: '393 QA checks',
