@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.12.10](https://github.com/forbiddenlink/elizabethannstein/compare/v1.12.9...v1.12.10) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** raise minimatch override floor to 11.0.10 ([#246](https://github.com/forbiddenlink/elizabethannstein/issues/246)) ([9d64963](https://github.com/forbiddenlink/elizabethannstein/commit/9d64963b8759693b2a7767f31c6c8a28e848b9be))
+
 ## [1.12.9](https://github.com/forbiddenlink/elizabethannstein/compare/v1.12.8...v1.12.9) (2026-12-07)
 
 
