@@ -52,7 +52,7 @@ function getNumbers(project: Project): Array<{ label: string; value: string }> {
     .map((m) => ({ label: m.label, value: m.value }))
   const has = (label: string) => numbers.some((n) => n.label.toLowerCase().includes(label))
   if (project.metrics?.tests && !has('test')) {
-    numbers.push({ label: 'Automated tests', value: String(project.metrics.tests) })
+    numbers.push({ label: 'Automated tests', value: project.metrics.tests.toLocaleString('en-US') })
   }
   if (project.metrics?.team && !has('team')) {
     numbers.push({ label: 'Team size', value: String(project.metrics.team) })

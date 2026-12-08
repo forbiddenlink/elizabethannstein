@@ -119,7 +119,7 @@ export const galaxies: Galaxy[] = [
         title: 'Lead-Gen & Ops Platform',
         description:
           'A lead-generation and operations site I built for the same cybersecurity nonprofit (client confidential). Next.js 16, React 19, Drizzle and Neon Postgres, hosted on Vercel.',
-        role: 'Developer',
+        role: 'Director of Software Engineering',
         company: 'Cybersecurity nonprofit (confidential)',
         tags: ['Next.js 16', 'React 19', 'Drizzle', 'Neon', 'Better Auth'],
         color: '#FF6B35',
@@ -150,7 +150,7 @@ export const galaxies: Galaxy[] = [
         challenge:
           'Keeping 11 client sites on current Craft versions and plugins without breaking them.',
         solution:
-          'I standardized the Craft project-config CLI workflow, so content-model changes show up in version control, and I build templates in Twig and Tailwind from Figma designs.',
+          'I moved content-model changes into version control with Craft project config, and I build templates in Twig and Tailwind from Figma designs.',
         impact: 'Content-model changes on the 11 sites are traceable in version control.',
         impactMetrics: [{ label: 'Client Sites', value: '11', icon: 'globe' }],
       },
@@ -371,7 +371,16 @@ export const galaxies: Galaxy[] = [
         description:
           'Connects to your GitHub repos, parses the code with Tree-sitter, and generates docs that refresh on every push. A chat answers questions about the code with citations to files and lines. Free, Pro ($49/mo) and Team ($149/mo) plans through Stripe.',
         role: 'Creator',
-        tags: ['AI', 'Claude Sonnet', 'Tree-sitter', 'RAG', 'Stripe', 'PostgreSQL', 'Redis'],
+        tags: [
+          'AI',
+          'Claude Sonnet',
+          'Tree-sitter',
+          'RAG',
+          'Pinecone',
+          'Stripe',
+          'PostgreSQL',
+          'Redis',
+        ],
         color: '#00D9FF',
         brightness: 2,
         size: 'supermassive',
@@ -502,7 +511,7 @@ export const galaxies: Galaxy[] = [
         brightness: 1.5,
         size: 'medium',
         galaxy: 'ai',
-        links: { live: 'https://dev-interviewer-iota.vercel.app' },
+        status: 'archived',
         featured: false,
         dateRange: '2025',
         challenge: 'Algorithm sites do not practice the live back-and-forth of a coding interview.',
@@ -769,7 +778,6 @@ export const galaxies: Galaxy[] = [
         solution:
           'Yjs CRDTs for conflict-free sync that also works offline, a BlockNote and Tiptap block editor, Supertags for organizing pages, and built-in AI.',
         impact: 'Live at quantum-forge-self.vercel.app.',
-        impactMetrics: [{ label: 'Stack', value: 'Next.js 16 + Postgres', icon: 'layers' }],
       },
       {
         id: 'testimoniq',
@@ -1319,7 +1327,7 @@ export const galaxies: Galaxy[] = [
         title: 'Rocket Vitals',
         description:
           "Rocket Park's website QA product. Enter a URL and it crawls the site and runs 393 checks across SEO, accessibility, performance, security, links, content and AI readiness. Reports score findings by severity and include fix guidance and exports.",
-        role: 'Developer',
+        role: 'Software Engineering Intern',
         company: 'Rocket Park',
         tags: ['Next.js', 'TypeScript', 'Playwright', 'QA', 'SEO', 'Accessibility'],
         color: '#06FFA5',
@@ -1553,7 +1561,7 @@ export const galaxies: Galaxy[] = [
         color: '#FF006E',
         brightness: 1.4,
         size: 'medium',
-        galaxy: 'design',
+        galaxy: 'devtools',
         links: { github: 'https://github.com/forbiddenlink/rivet' },
         featured: false,
         dateRange: '2025',

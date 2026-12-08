@@ -72,22 +72,23 @@ export const FLAGSHIPS: Flagship[] = [
   },
   {
     id: 'rocketpark-craft-ecosystem',
-    title: 'Craft CMS at Rocket Park',
+    title: 'Rocket Vitals at Rocket Park',
     org: 'Rocket Park, Craft CMS agency',
     years: '2025-26',
     summary:
       'I work on Rocket Vitals, the agency’s website QA scanner, and have worked on upgrades across eleven of its Craft CMS client sites.',
-    proof: '11 client sites',
-    status: 'past',
-    statusSub: '2025-26',
+    proof: '393 QA checks',
+    status: 'live',
+    statusUrl: 'https://rocketvitals.com',
+    statusSub: 'Rocket Vitals',
     cases: [
-      {
-        heading: 'Client sites',
-        body: 'I worked on Craft CMS upgrades, plugin updates, and Twig templates built from Figma across eleven client sites, with content-model changes tracked through project config.',
-      },
       {
         heading: 'Rocket Vitals',
         body: 'A scanner that crawls a site and runs 393 checks across accessibility, performance, SEO, security and more. It is what I work on now.',
+      },
+      {
+        heading: 'Client sites',
+        body: 'I worked on Craft CMS upgrades, plugin updates, and Twig templates built from Figma across eleven client sites, with content-model changes tracked through project config.',
       },
       {
         heading: 'Tooling',
@@ -95,8 +96,8 @@ export const FLAGSHIPS: Flagship[] = [
       },
     ],
     metrics: [
-      { value: '11', label: 'Client sites' },
       { value: '393', label: 'QA checks in Rocket Vitals' },
+      { value: '11', label: 'Client sites' },
     ],
     links: [{ label: 'Rocket Vitals', href: 'https://rocketvitals.com', external: true }],
   },

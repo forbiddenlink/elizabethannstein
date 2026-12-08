@@ -40,6 +40,7 @@ export default function CityPage() {
       tabIndex={-1}
       className="relative w-full h-dvh overflow-hidden bg-[#02040a] outline-none"
     >
+      <h1 className="sr-only">Project city: my repositories as a 3D map</h1>
       <div className="absolute inset-0 z-0" aria-hidden="true">
         <Scene3DErrorBoundary maxRetries={3} retryDelay={2000}>
           <CityScene model={cityModel} selectedId={selectedId} onSelectNode={setSelectedId} />
