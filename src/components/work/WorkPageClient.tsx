@@ -28,6 +28,9 @@ interface WorkPageClientProps {
   initialSortParam: string | null
 }
 
+/** Rows shown on a phone before the archive asks for a tap (see `.archive[data-collapsed]`). */
+const ARCHIVE_PREVIEW = 16
+
 function projectMatchesQuery(project: Project, query: string): boolean {
   return (
     project.title.toLowerCase().includes(query) ||
@@ -165,6 +168,18 @@ export function WorkPageClient({
   // click away instead of padding the first screen.
   const [showExperiments, setShowExperiments] = useState(initialViewParam === 'all')
   const searchInputRef = useRef<HTMLInputElement>(null)
+  // On a phone the archive opens on a short preview, because 60-odd rows is a long scroll. The
+  // server HTML keeps every row; the preview only starts after hydration, so no-JS readers and
+  // crawlers see the whole list.
+  const [enhanced, setEnhanced] = useState(false)
+  const [archiveExpanded, setArchiveExpanded] = useState(false)
+  useEffect(() => setEnhanced(true), [])
+  useEffect(() => {
+    if (!archiveExpanded) return
+    document
+      .querySelector<HTMLAnchorElement>(`#archive tbody tr:nth-child(${ARCHIVE_PREVIEW + 1}) a`)
+      ?.focus({ preventScroll: true })
+  }, [archiveExpanded])
 
   // '/' keyboard shortcut focuses the search input
   useEffect(() => {
@@ -242,6 +257,8 @@ export function WorkPageClient({
     [allProjects]
   )
   const filtersActive = Boolean(searchQuery.trim() || selectedGalaxy || selectedTag)
+  const previewCollapsed =
+    enhanced && !archiveExpanded && !filtersActive && filteredProjects.length > ARCHIVE_PREVIEW + 4
 
   function resetFilters() {
     setSearchQuery('')
@@ -381,7 +398,11 @@ export function WorkPageClient({
             </button>
           </div>
         ) : (
-          <table className={styles.archive}>
+          <table
+            id="archive-table"
+            className={styles.archive}
+            data-collapsed={previewCollapsed ? '' : undefined}
+          >
             <caption className="sr-only">
               Project archive: name, years, one-sentence description, and category
             </caption>
@@ -425,6 +446,17 @@ export function WorkPageClient({
               })}
             </tbody>
           </table>
+        )}
+        {previewCollapsed && (
+          <button
+            type="button"
+            className={`eBtn eBtnGhost ${styles.showAll}`}
+            aria-controls="archive-table"
+            aria-expanded="false"
+            onClick={() => setArchiveExpanded(true)}
+          >
+            Show all {filteredProjects.length} projects
+          </button>
         )}
       </section>
 

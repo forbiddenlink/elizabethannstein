@@ -197,3 +197,12 @@
   letter-spacing: 0;
   color: var(--le-accent-ink);
 }
+
+/* Phone: tiles stack one per row, so the 7.5rem floor (meant to even out a multi-column grid)
+   only adds dead space. Let each tile take what its text needs. */
+@media (max-width: 640px) {
+  .row {
+    min-height: 0;
+    gap: 0.35rem;
+  }
+}

@@ -531,6 +531,24 @@
   border-right: 0;
 }
 
+/* A four-up band gives each system ~15rem: name and state side by side forced the name to break
+   mid-word ("TimeSlipSearc / h"). Stack the state under the host instead. */
+@media (min-width: 640px) {
+  .ledgerBand .ledgerRow {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ledgerBand .state {
+    grid-column: 1;
+    grid-row: auto;
+    align-self: start;
+    margin-top: 0.35rem;
+    text-align: left;
+  }
+  .ledgerBand .sys {
+    overflow-wrap: break-word;
+  }
+}
+
 /* the other demos, as a quiet index under the flagship rather than competing tabs */
 .moreDemosLead {
   margin: 0 0 0.5rem;
