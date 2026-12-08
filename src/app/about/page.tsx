@@ -101,9 +101,8 @@ export default function AboutPage() {
           <div>
             <h1 className={styles.title}>Hi, I&apos;m Liz.</h1>
             <p className={styles.lede}>
-              I&apos;m a full-stack engineer and designer. I like the part of the job where
-              something real goes live and people start using it. Most of what I build is in
-              production somewhere, and the rest is how I learn.
+              I&apos;m a full-stack engineer and designer. Most of what I build is in production
+              somewhere, and the rest is how I learn.
             </p>
             <p className={styles.avail}>
               <span className="eStateDot" aria-hidden="true" />
