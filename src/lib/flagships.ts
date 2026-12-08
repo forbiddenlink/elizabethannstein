@@ -73,10 +73,10 @@ export const FLAGSHIPS: Flagship[] = [
   {
     id: 'rocketpark-craft-ecosystem',
     title: 'Rocket Vitals at Rocket Park',
-    org: 'Rocket Park, Craft CMS agency',
+    org: 'Rocket Park, software engineering intern',
     years: '2025-26',
     summary:
-      'I work on Rocket Vitals, the agency’s website QA scanner, and have worked on upgrades across eleven of its Craft CMS client sites.',
+      'As a software engineering intern, I work on Rocket Vitals, the agency’s website QA scanner, and have worked on upgrades across eleven of its Craft CMS client sites.',
     proof: '393 QA checks',
     status: 'live',
     statusUrl: 'https://rocketvitals.com',

@@ -15,6 +15,8 @@ describe('public claims match what is verifiably true', () => {
     if (!rp) return
     expect(rp.status).toBe('live')
     expect(rp.statusUrl).toBe('https://rocketvitals.com')
+    // A live status next to a product must not read as ownership: the card says intern.
+    expect(rp.summary).toMatch(/\bintern\b/i)
     const sites = rp.cases.find((c) => c.heading === 'Client sites')?.body ?? ''
     expect(sites).toMatch(/^I worked on/)
   })
