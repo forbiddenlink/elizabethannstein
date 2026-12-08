@@ -633,7 +633,7 @@ export const galaxies: Galaxy[] = [
         featured: true,
         dateRange: '2023-2026',
         challenge:
-          'AI can write a resume, but it cannot fake the work. Hiring teams need to see how a candidate actually built something.',
+          'A resume lists skills. Hiring teams need to see how a candidate actually built something.',
         solution:
           "A browser editor runs the candidate's code against a hidden test suite. The server counts every graded run and records how much code each one added, so the result shows more than a pass or fail. Built on Next.js, Supabase and Stripe.",
         impact:

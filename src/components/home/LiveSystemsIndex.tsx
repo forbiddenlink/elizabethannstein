@@ -265,7 +265,7 @@ export function LiveSystemsIndex({
               Elizabeth Stein <span>Full-stack engineer and designer</span>
             </h1>
             <p className={styles.claim}>
-              I design and build software that ships, from the data model to the last pixel.
+              I design and build software that actually ships, then keep the receipts.
             </p>
             <div className={styles.heroMeta}>
               <p className={styles.standfirst}>

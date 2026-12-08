@@ -7,7 +7,7 @@ export const contentType = 'image/png'
 export default function Image() {
   return renderOgCard({
     eyebrow: 'Full-stack engineer and designer',
-    title: 'I design and build software that ships, from the data model to the last pixel.',
+    title: 'I design and build software that actually ships, then keep the receipts.',
     facts: ['Dynamics 365 in production', 'Algolia challenge winner', 'npm publisher'],
   })
 }
