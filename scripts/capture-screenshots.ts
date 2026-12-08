@@ -1,100 +1,100 @@
 /**
- * Capture screenshots for portfolio projects that have live URLs but no existing screenshot.
+ * Retake the project screenshots from the live sites.
+ *
+ * Reads every project with a web `links.live` from galaxyData, opens it at 1440x900, waits for
+ * fonts, dismisses cookie banners, and writes a webp next to the name the screenshot map already
+ * uses (src/lib/projectScreenshots.ts), or `<id>.webp` for a project that has none yet.
+ * A site that errors, or lands on an error or bot-check page, is skipped and listed, so a good
+ * existing image is never replaced by a bad one.
  *
  * Usage:
- *   pnpm exec playwright test scripts/capture-screenshots.ts
- *   OR: npx tsx scripts/capture-screenshots.ts
+ *   pnpm exec tsx scripts/capture-screenshots.ts [--out <dir>] [--only id,id]
  *
  * Prerequisites: pnpm exec playwright install chromium
  */
 
-import { chromium } from '@playwright/test'
 import { existsSync, mkdirSync } from 'node:fs'
 import { resolve } from 'node:path'
+import { chromium, type Page } from '@playwright/test'
+import sharp from 'sharp'
+import { allProjects } from '../src/lib/galaxyData'
+import { PROJECT_SCREENSHOTS } from '../src/lib/projectScreenshots'
 
-// Projects with live URLs — manually extracted from galaxyData.ts
-// Only includes projects that DON'T already have screenshots
-const PROJECTS_TO_CAPTURE: { id: string; url: string }[] = [
-  // AI
-  { id: 'codebase-onboarding-tool', url: 'https://codebase-onboarding-tool.vercel.app' },
-  { id: 'explainthiscode', url: 'https://explainthiscode.ai' },
-  { id: 'autodocs-ai', url: 'https://automadocs.com' },
-  { id: 'mcp-server-studio', url: 'https://mcp-server-studio.vercel.app' },
-  { id: 'interview-ace', url: 'https://interview-ace-self.vercel.app' },
-  { id: 'storyvision', url: 'https://storyvision-tawny.vercel.app' },
-  // Full-Stack
-  { id: 'hire-ready', url: 'https://imhireready.com' },
-  { id: 'ucp-guard', url: 'https://ucpguard.com' },
-  { id: 'site-sheriff', url: 'https://site-sheriff.vercel.app' },
-  { id: 'aqualog', url: 'https://myaqualog.com' },
-  { id: 'dareuradio', url: 'https://dareuradio.com' },
-  { id: 'testimoniq', url: 'https://testimoniq.com' },
-  { id: 'dwello', url: 'https://dwello.vercel.app' },
-  { id: 'carefulship', url: 'https://carefulship.com' },
-  // DevTools
-  { id: 'accessibility-checker', url: 'https://accessibiliy-checker.vercel.app' },
-  { id: 'consent-compass', url: 'https://consent-compass.vercel.app' },
-  { id: 'rocket-vitals', url: 'https://rocket-vitals.vercel.app' },
-  // Design
-  { id: 'codecraft-dev', url: 'https://codecraft-dev-one.vercel.app' },
-  { id: 'color-studio', url: 'https://color-studio-mu.vercel.app' },
-  { id: 'space-travel', url: 'https://space-travel-website-theta.vercel.app' },
-  // Experimental
-  { id: 'ocean-simulator', url: 'https://ocean-simulator-silk.vercel.app' },
-  { id: 'competitor-stalker', url: 'https://competitor-stalker.vercel.app' },
-  { id: 'cereal-tasting', url: 'https://cereal-tasting.vercel.app' },
-  { id: 'constellation-events', url: 'https://constellation-events.vercel.app' },
-  { id: 'app-idea-miner', url: 'https://app-idea-miner.vercel.app' },
-  { id: 'ai-spend-tracker', url: 'https://ai-spend-tracker.vercel.app' },
-]
-
-const SCREENSHOT_DIR = resolve(process.cwd(), 'public/screenshots')
-
-async function main() {
-  if (!existsSync(SCREENSHOT_DIR)) {
-    mkdirSync(SCREENSHOT_DIR, { recursive: true })
-  }
-
-  const browser = await chromium.launch({ headless: true })
-  const context = await browser.newContext({
-    viewport: { width: 1280, height: 720 },
-    deviceScaleFactor: 2,
-    colorScheme: 'dark',
-  })
-
-  let captured = 0
-  let skipped = 0
-  let failed = 0
-
-  for (const project of PROJECTS_TO_CAPTURE) {
-    const outPath = resolve(SCREENSHOT_DIR, `${project.id}.png`)
-
-    // Skip if already exists (check both png and webp)
-    if (existsSync(outPath) || existsSync(outPath.replace('.png', '.webp'))) {
-      console.log(`  SKIP ${project.id} (already exists)`)
-      skipped++
-      continue
-    }
-
-    try {
-      const page = await context.newPage()
-      console.log(`  CAPTURE ${project.id} → ${project.url}`)
-      await page.goto(project.url, { waitUntil: 'networkidle', timeout: 30000 })
-      // Wait for any animations/transitions to settle
-      await page.waitForTimeout(2000)
-      await page.screenshot({ path: outPath, type: 'png' })
-      await page.close()
-      captured++
-    } catch (err) {
-      console.error(`  FAIL ${project.id}: ${(err as Error).message}`)
-      failed++
-    }
-  }
-
-  await browser.close()
-
-  console.log(`\nDone: ${captured} captured, ${skipped} skipped, ${failed} failed`)
-  console.log(`\nNext step: Add new screenshots to PROJECT_SCREENSHOTS map in WorkPageClient.tsx`)
+const arg = (name: string): string | undefined => {
+  const i = process.argv.indexOf(`--${name}`)
+  return i === -1 ? undefined : process.argv[i + 1]
 }
 
-main()
+const OUT_DIR = resolve(process.cwd(), arg('out') ?? 'public/screenshots')
+const ONLY = arg('only')?.split(',')
+const NOT_A_SITE = /(^|\.)(npmjs\.com|github\.com)$/
+const BAD_TITLE = /404|not found|application error|security checkpoint|just a moment|access denied/i
+
+const targets = allProjects.flatMap((p) => {
+  const url = p.links?.live
+  if (!url || !/^https?:\/\//.test(url)) return []
+  if (NOT_A_SITE.test(new URL(url).hostname)) return []
+  if (ONLY && !ONLY.includes(p.id)) return []
+  const mapped = PROJECT_SCREENSHOTS[p.id]
+  return [{ id: p.id, url, file: mapped ? mapped.split('/').pop() : `${p.id}.webp` }] as {
+    id: string
+    url: string
+    file: string
+  }[]
+})
+
+async function dismissBanners(page: Page): Promise<void> {
+  const names = /^(accept|decline|reject|allow|agree|got it|i understand|ok(ay)?$|dismiss)/i
+  for (const role of ['button', 'link'] as const) {
+    const el = page.getByRole(role, { name: names }).first()
+    if (await el.isVisible().catch(() => false)) await el.click({ timeout: 1500 }).catch(() => {})
+  }
+}
+
+async function main(): Promise<void> {
+  mkdirSync(OUT_DIR, { recursive: true })
+  const browser = await chromium.launch({ headless: true })
+  const context = await browser.newContext({
+    viewport: { width: 1440, height: 900 },
+    deviceScaleFactor: 1,
+  })
+  const failed: string[] = []
+  let captured = 0
+
+  const queue = [...targets]
+  const worker = async (): Promise<void> => {
+    for (let t = queue.shift(); t; t = queue.shift()) {
+      const page = await context.newPage()
+      try {
+        const res = await page.goto(t.url, { waitUntil: 'domcontentloaded', timeout: 30000 })
+        await page.waitForLoadState('networkidle', { timeout: 12000 }).catch(() => {})
+        await page.evaluate(() => document.fonts.ready)
+        await dismissBanners(page)
+        await page.waitForTimeout(2500)
+        const status = res?.status() ?? 0
+        const title = await page.title()
+        const text = await page.evaluate(() => document.body?.innerText.trim().length ?? 0)
+        if (status >= 400 || BAD_TITLE.test(title) || text < 40) {
+          throw new Error(`status ${status}, title "${title}", ${text} chars of text`)
+        }
+        const png = await page.screenshot({ type: 'png' })
+        await sharp(png).webp({ quality: 72, effort: 5 }).toFile(resolve(OUT_DIR, t.file))
+        console.log(`OK    ${t.id} -> ${t.file}`)
+        captured++
+      } catch (err) {
+        failed.push(`${t.id} (${t.url}): ${(err as Error).message.split('\n')[0]}`)
+        console.log(`SKIP  ${t.id}`)
+      } finally {
+        await page.close()
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: Number(arg("workers") ?? 4) }, () => worker()))
+  await browser.close()
+
+  console.log(`\n${captured} captured, ${failed.length} skipped (out: ${OUT_DIR})`)
+  for (const f of failed) console.log(`  - ${f}`)
+  if (!existsSync(OUT_DIR)) process.exitCode = 1
+}
+
+void main()

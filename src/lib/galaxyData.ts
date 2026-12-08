@@ -775,7 +775,7 @@ export const galaxies: Galaxy[] = [
         id: 'testimoniq',
         title: 'Testimoniq',
         description:
-          'A SaaS for collecting customer testimonials as text, video or images and showing them on your site with 11 widget layouts. AI scores sentiment and quality, and there are NPS surveys and SMS requests. Stripe billing has Free, Pro and Agency plans.',
+          'A SaaS for collecting customer testimonials as text, video or images and showing them on your site with 11 widget layouts. AI scores sentiment and quality, and there are NPS surveys and SMS requests. Stripe billing has Free, Pro and Agency plans. It also has a remote MCP server, listed in the official MCP Registry as io.github.forbiddenlink/testimoniq.',
         role: 'Creator',
         tags: ['Next.js', 'React', 'TypeScript', 'Stripe', 'AI'],
         color: '#9D4EDD',
@@ -789,7 +789,8 @@ export const galaxies: Galaxy[] = [
           'Customer quotes end up scattered across email and Slack, and getting them onto a site takes manual work.',
         solution:
           'Branded collection forms with video recording and ratings, AI sentiment scoring, and embeddable widgets. Stripe Checkout handles the paid plans.',
-        impact: 'Live at testimoniq.com with Stripe checkout.',
+        impact:
+          'Live at testimoniq.com with Stripe checkout. Its remote MCP server was listed in the official MCP Registry in December 2026.',
         impactMetrics: [{ label: 'Widget Layouts', value: '11', icon: 'layout' }],
       },
       {
@@ -808,6 +809,75 @@ export const galaxies: Galaxy[] = [
         dateRange: '2026',
         challenge: 'Oil changes, filter swaps and renewals get forgotten until something breaks.',
         solution: 'One app that tracks recurring maintenance across seven areas of life.',
+      },
+      {
+        id: 'every-jot',
+        title: 'Every Jot',
+        description:
+          'A public, read-only Bible study site with the King James Version as the default text. About 12,000 study pages hold cross references, parallel passages and reading notes, with the Hebrew and Greek words, maps and people beside the text. Owner-only AI study tools and an MCP server sit behind a sign-in and are not part of the public site.',
+        role: 'Creator',
+        tags: ['Next.js', 'TypeScript'],
+        color: '#9B2C2C',
+        brightness: 1.3,
+        size: 'medium',
+        galaxy: 'fullstack',
+        links: {
+          live: 'https://everyjot.org',
+        },
+        featured: false,
+        dateRange: '2026',
+        challenge:
+          'Reading a passage in context means jumping between a lexicon, a map, a cross reference list and a commentary.',
+        solution:
+          'Put the Hebrew and Greek words, cross references, maps and people beside the text, and publish the library as study pages that anyone can read without signing in.',
+        impact:
+          'Public since November 23, 2026 at everyjot.org, renamed from Scripture Lens on November 24. The sitemap lists about 12,000 pages.',
+      },
+      {
+        id: 'bible-atlas',
+        title: 'Bible Atlas',
+        description:
+          'A free map of biblical places, people and passages. Each place carries a confidence rating, from firmly identified to tentative or disputed, so the map does not claim more than its sources do.',
+        role: 'Creator',
+        tags: ['Next.js', 'TypeScript'],
+        color: '#C98A3B',
+        brightness: 1.2,
+        size: 'small',
+        galaxy: 'fullstack',
+        links: {
+          live: 'https://bible-atlas-five.vercel.app',
+          github: 'https://github.com/forbiddenlink/bible-atlas',
+        },
+        featured: false,
+        dateRange: '2026',
+        challenge:
+          'Maps of the Bible often draw every place with the same certainty, even when scholars disagree where it was.',
+        solution:
+          'Show how sure the location is for every marker, and list the verses that mention each place, starting with the most-mentioned ones.',
+        impact:
+          'Live at bible-atlas-five.vercel.app. Place data comes from OpenBible.info and people data from Theographic, both under Creative Commons licenses.',
+      },
+      {
+        id: 'goodshape',
+        title: 'GoodShape',
+        description:
+          "A home maintenance tracker that keeps the date on every recurring chore, such as the furnace filter, the oil change, a dog's shots or an annual renewal, and says when each comes around again. There is no account, and the list stays on the device. It also has product recall pages.",
+        role: 'Creator',
+        tags: ['Next.js', 'TypeScript'],
+        color: '#2F6F8F',
+        brightness: 1.2,
+        size: 'small',
+        galaxy: 'fullstack',
+        links: {
+          live: 'https://goodshape.app',
+        },
+        featured: false,
+        dateRange: '2026',
+        challenge:
+          'Maintenance dates live in spreadsheets and calendar reminders that nobody rewrites when the chore repeats.',
+        solution:
+          'Write the date once and let the app schedule the next one, with no sign-up and nothing stored on a server.',
+        impact: 'Live at goodshape.app.',
       },
     ],
   },
@@ -1072,7 +1142,7 @@ export const galaxies: Galaxy[] = [
         id: 'ally-a11y',
         title: 'Ally A11y CLI',
         description:
-          'An accessibility CLI that scans pages with axe-core, scores issues by impact, and can apply fixes as you save files (`ally watch --fix-on-save`).',
+          'An accessibility CLI that scans pages with axe-core, scores issues by impact, and can apply fixes as you save files (`ally watch --fix-on-save`). It also ships an MCP server, so an AI assistant can run scans and fixes through tools.',
         role: 'Creator',
         tags: ['CLI', 'Accessibility', 'Node.js', 'TypeScript', 'npm'],
         color: '#06FFA5',
@@ -1088,7 +1158,8 @@ export const galaxies: Galaxy[] = [
         challenge: 'Accessibility reports list problems and leave the fixing to you.',
         solution:
           'Impact scoring ranks the findings, and watch mode applies fixes it is at least 90% confident about when you save.',
-        impact: 'Published on npm as ally-a11y under the MIT license.',
+        impact:
+          'Published on npm as ally-a11y, version 1.0.2 (December 6, 2026), under the MIT license.',
       },
       {
         id: 'api-watchdog',
@@ -1108,8 +1179,8 @@ export const galaxies: Galaxy[] = [
         solution: 'Scheduled schema checks with a diff, and alerts when something changes.',
       },
       {
-        id: 'multipersonas',
-        title: 'MultiPersonas',
+        id: 'personaudit',
+        title: 'Personaudit',
         description:
           'A CLI that crawls a site, including pages behind a login, and runs axe-core at every state it reaches. A second command adds LLM personas, such as a first-time visitor or a mobile user on slow 3G, that try to finish a task and report whether they could.',
         role: 'Creator',
@@ -1128,7 +1199,7 @@ export const galaxies: Galaxy[] = [
         solution:
           '`scan` crawls with a saved session and runs axe-core on each state. `run` adds the personas.',
         impact:
-          "In the repo's own head-to-head test, the personas did not find accessibility defects that the crawler missed, so I use them to measure task success.",
+          "Published on npm as personaudit, version 0.4.0. In the repo's own head-to-head test, the personas did not find accessibility defects that the crawler missed, so I use them to measure task success.",
       },
       {
         id: 'design-spine',
@@ -1247,7 +1318,7 @@ export const galaxies: Galaxy[] = [
         id: 'rocket-vitals',
         title: 'Rocket Vitals',
         description:
-          "Rocket Park's website QA product. Enter a URL and it crawls the site and runs more than 385 checks across SEO, accessibility, performance, security, links, content and AI readiness. Reports score findings by severity and include fix guidance and exports.",
+          "Rocket Park's website QA product. Enter a URL and it crawls the site and runs 393 checks across SEO, accessibility, performance, security, links, content and AI readiness. Reports score findings by severity and include fix guidance and exports.",
         role: 'Developer',
         company: 'Rocket Park',
         tags: ['Next.js', 'TypeScript', 'Playwright', 'QA', 'SEO', 'Accessibility'],
@@ -1262,7 +1333,7 @@ export const galaxies: Galaxy[] = [
         solution:
           'A crawler with checks for each category, severity scoring, and regression monitoring with thresholds you set, so score drops show up between scans.',
         impact: 'Live at rocketvitals.com. I work on it now.',
-        impactMetrics: [{ label: 'QA Checks', value: '385+', icon: 'check' }],
+        impactMetrics: [{ label: 'QA Checks', value: '393', icon: 'check' }],
       },
       {
         id: 'site-sheriff',
@@ -1283,6 +1354,28 @@ export const galaxies: Galaxy[] = [
         solution:
           'A crawler with static checks plus axe-core accessibility rules on desktop and mobile viewports, and severity-weighted findings.',
         impact: 'The GitHub repository is public and archived.',
+      },
+      {
+        id: 'remedylog',
+        title: 'RemedyLog',
+        description:
+          'A dated, hash-chained record of accessibility work: each violation found, each fix shipped and who signed off. It includes a free page scan and a sample ledger, so a team can show its work with a history instead of a single mutable script.',
+        role: 'Creator',
+        tags: ['Next.js', 'TypeScript'],
+        color: '#3A7D6E',
+        brightness: 1.1,
+        size: 'small',
+        galaxy: 'devtools',
+        links: {
+          live: 'https://remedylog.vercel.app',
+        },
+        featured: false,
+        status: 'in-progress',
+        dateRange: '2026',
+        challenge: 'An accessibility overlay gives a team no history of what was found or fixed.',
+        solution:
+          'Chain every entry to the one before it with a hash, so the record shows when each issue was logged and when it was fixed.',
+        impact: 'Live at remedylog.vercel.app as a prototype.',
       },
     ],
   },
@@ -1896,6 +1989,27 @@ export const galaxies: Galaxy[] = [
         dateRange: '2026',
         challenge: 'AI tool costs add up across several providers.',
         solution: 'A Next.js dashboard that brings the spend together in one place.',
+      },
+      {
+        id: 'ghost-drift',
+        title: 'Ghost Drift',
+        description:
+          'A daily-track racing game in the browser. Every player gets the same track each UTC day, with gold, silver and bronze target times and a ladder of ghost cars to race. Hold a slide, then let go for a boost.',
+        role: 'Creator',
+        tags: ['TypeScript'],
+        color: '#E04F9C',
+        brightness: 1.3,
+        size: 'small',
+        galaxy: 'experimental',
+        links: {
+          live: 'https://ghost-drift.vercel.app',
+        },
+        featured: false,
+        dateRange: '2026',
+        challenge: 'A racing game needs a reason to come back tomorrow.',
+        solution:
+          "One shared track per day, medal times to beat and ghosts to chase, so a run is comparable with everyone else's.",
+        impact: 'Live at ghost-drift.vercel.app.',
       },
     ],
   },

@@ -36,6 +36,12 @@ const nextConfig = {
         permanent: true,
       },
       {
+        // MultiPersonas was renamed Personaudit (2026-12); keep the old case-study URL working.
+        source: '/work/multipersonas',
+        destination: '/work/personaudit',
+        permanent: true,
+      },
+      {
         // WillWise is decommissioned for now; keep old links landing somewhere real.
         source: '/work/willwise',
         destination: '/work',

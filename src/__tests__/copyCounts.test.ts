@@ -11,7 +11,7 @@ import { allProjects, galaxies } from '@/lib/galaxyData'
  * When the catalogue grows, this fails and names the copy that needs editing.
  */
 const SPELLED_TOTAL: Record<string, string> = {
-  '88': 'Eighty-eight',
+  '93': 'Ninety-three',
 }
 
 const read = (p: string) => readFileSync(join(process.cwd(), p), 'utf8')
