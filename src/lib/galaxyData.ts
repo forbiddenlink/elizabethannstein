@@ -1340,8 +1340,13 @@ export const galaxies: Galaxy[] = [
         challenge: 'Agencies need QA reports that a client can act on.',
         solution:
           'A crawler with checks for each category, severity scoring, and regression monitoring with thresholds you set, so score drops show up between scans.',
-        impact: 'Live at rocketvitals.com. I work on it now.',
-        impactMetrics: [{ label: 'QA Checks', value: '393', icon: 'check' }],
+        impact:
+          'Live at rocketvitals.com. I work on it now. On 2026-12-13 its production database held 1,058 completed scans covering 50,998 audited pages.',
+        impactMetrics: [
+          { label: 'QA Checks', value: '393', icon: 'check' },
+          { label: 'Completed Scans', value: '1,058', icon: 'globe' },
+          { label: 'Pages Audited', value: '50,998', icon: 'layers' },
+        ],
       },
       {
         id: 'site-sheriff',
