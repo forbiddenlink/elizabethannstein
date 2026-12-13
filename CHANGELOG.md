@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.0](https://github.com/forbiddenlink/elizabethannstein/compare/v1.13.0...v1.14.0) (2026-12-13)
+
+
+### Features
+
+* **portfolio:** show measured Rocket Vitals usage ([#257](https://github.com/forbiddenlink/elizabethannstein/issues/257)) ([aebda61](https://github.com/forbiddenlink/elizabethannstein/commit/aebda61da39a32205855c352190444fe2aaaf65a))
+
 ## [1.13.0](https://github.com/forbiddenlink/elizabethannstein/compare/v1.12.10...v1.13.0) (2026-12-08)
 
 
