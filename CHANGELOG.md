@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.1](https://github.com/forbiddenlink/elizabethannstein/compare/v1.14.0...v1.14.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** patch vite and semver advisories ([#261](https://github.com/forbiddenlink/elizabethannstein/issues/261)) ([29f1f66](https://github.com/forbiddenlink/elizabethannstein/commit/29f1f66a978d73cc5019f94419193e77d60ff9f6))
+
 ## [1.14.0](https://github.com/forbiddenlink/elizabethannstein/compare/v1.13.0...v1.14.0) (2026-12-13)
 
 
