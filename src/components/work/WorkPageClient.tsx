@@ -11,6 +11,7 @@ import { staticStatus, whoLine, withoutEmoji } from '@/lib/flagshipDisplay'
 import { FLAGSHIPS, type Flagship } from '@/lib/flagships'
 import { isProofCatalogProject } from '@/lib/proofLayer'
 import type { Galaxy, Project } from '@/lib/types'
+import { compareNewest, parseYear, shortYears } from '@/lib/workArchiveDates'
 import styles from './WorkPageClient.module.css'
 
 interface WorkPageClientProps {
@@ -74,25 +75,6 @@ function categoryLabel(galaxy: Galaxy): string {
   return CATEGORY_LABEL[galaxy.id] ?? galaxy.name
 }
 
-function parseYear(dateRange: string | undefined, position: 'first' | 'last'): number {
-  if (!dateRange) return 0
-  const years = dateRange.match(/\d{4}/g)
-  if (!years?.length) return 0
-  return position === 'last'
-    ? Number.parseInt(years[years.length - 1], 10)
-    : Number.parseInt(years[0], 10)
-}
-
-/** "2025-2026" reads as "2025-26" in the table's year column. */
-function shortYears(dateRange: string | undefined): string {
-  if (!dateRange) return ''
-  const first = parseYear(dateRange, 'first')
-  const last = parseYear(dateRange, 'last')
-  if (!first) return dateRange
-  if (first === last) return String(first)
-  return `${first}-${String(last).slice(2)}`
-}
-
 function sortProjects(projects: Project[], order: SortOrder): Project[] {
   const sorted = [...projects]
   switch (order) {
@@ -100,10 +82,10 @@ function sortProjects(projects: Project[], order: SortOrder): Project[] {
       return sorted.sort((a, b) => {
         if (a.featured && !b.featured) return -1
         if (!a.featured && b.featured) return 1
-        return parseYear(b.dateRange, 'last') - parseYear(a.dateRange, 'last')
+        return compareNewest(a.dateRange, b.dateRange)
       })
     case 'newest':
-      return sorted.sort((a, b) => parseYear(b.dateRange, 'last') - parseYear(a.dateRange, 'last'))
+      return sorted.sort((a, b) => compareNewest(a.dateRange, b.dateRange))
     case 'oldest':
       return sorted.sort(
         (a, b) => parseYear(a.dateRange, 'first') - parseYear(b.dateRange, 'first')
