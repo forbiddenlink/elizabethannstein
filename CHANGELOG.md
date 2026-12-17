@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.2](https://github.com/forbiddenlink/elizabethannstein/compare/v1.14.1...v1.14.2) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** bump next to 16.5.2 for the Dec 15 security advisories ([#263](https://github.com/forbiddenlink/elizabethannstein/issues/263)) ([534ca94](https://github.com/forbiddenlink/elizabethannstein/commit/534ca94b92022f6b766df4c4abcfa4da25182030))
+
 ## [1.14.1](https://github.com/forbiddenlink/elizabethannstein/compare/v1.14.0...v1.14.1) (2026-12-16)
 
 
