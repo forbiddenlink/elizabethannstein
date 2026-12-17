@@ -16,7 +16,8 @@ export function parseYear(
   if (!years?.length) return 0
   if (position === 'last') {
     // An open-ended range runs through the current year.
-    if (isOngoing(dateRange)) return Math.max(currentYear, Number.parseInt(years[years.length - 1], 10))
+    if (isOngoing(dateRange))
+      return Math.max(currentYear, Number.parseInt(years[years.length - 1], 10))
     return Number.parseInt(years[years.length - 1], 10)
   }
   return Number.parseInt(years[0], 10)
