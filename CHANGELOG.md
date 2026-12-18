@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.3](https://github.com/forbiddenlink/elizabethannstein/compare/v1.14.2...v1.14.3) (2026-12-18)
+
+
+### Bug Fixes
+
+* **work:** show and sort ongoing roles as ongoing in the archive ([#265](https://github.com/forbiddenlink/elizabethannstein/issues/265)) ([509d43b](https://github.com/forbiddenlink/elizabethannstein/commit/509d43b1eea2876276fa4ae3f374d8222a244b25))
+
 ## [1.14.2](https://github.com/forbiddenlink/elizabethannstein/compare/v1.14.1...v1.14.2) (2026-12-17)
 
 
