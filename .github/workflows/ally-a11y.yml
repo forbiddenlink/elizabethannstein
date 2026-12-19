@@ -15,7 +15,6 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - name: Ally accessibility scan
-        continue-on-error: true
         uses: forbiddenlink/ally@1afd91a48a4be51548600a1f3070ebd01ca88240 # main
         with:
           path: "."
@@ -23,10 +22,11 @@ jobs:
           max-files: "500"
           output: ".ally"
       - name: Upload report
-        if: ${{ failure() }}
+        if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: ally-a11y-report
           path: ".ally/**"
           if-no-files-found: warn
+          include-hidden-files: true
           retention-days: 7
