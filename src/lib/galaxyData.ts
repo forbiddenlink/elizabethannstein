@@ -1741,7 +1741,7 @@ export const galaxies: Galaxy[] = [
           github: 'https://github.com/forbiddenlink/cereal-tasting',
         },
         featured: false,
-        dateRange: '2025',
+        dateRange: '2026',
         challenge: 'Commit to a joke hard enough that it reads as a real luxury brand.',
         solution:
           'A noir-nostalgia React app with a tasting-flight cart, a milk pairing calculator, a quiz with shareable results and a certificate drawn on canvas.',
