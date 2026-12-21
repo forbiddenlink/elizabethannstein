@@ -1,258 +1,251 @@
 {
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-21",
   "source": "merged pull requests on github.com/forbiddenlink",
   "entries": [
+    {
+      "repo": "apoc-bnb",
+      "title": "lean harder into the Airbnb parody",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/apoc-bnb/pull/151",
+      "mergedAt": "2026-12-21"
+    },
+    {
+      "repo": "apoc-bnb",
+      "title": "raids, achievements, and UX dead-end fixes",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/apoc-bnb/pull/149",
+      "mergedAt": "2026-12-21"
+    },
+    {
+      "repo": "design-spine",
+      "title": "capture in Firefox and WebKit",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/design-spine/pull/136",
+      "mergedAt": "2026-12-21"
+    },
+    {
+      "repo": "design-spine",
+      "title": "shard capture across CI matrix jobs and merge the results",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/design-spine/pull/135",
+      "mergedAt": "2026-12-21"
+    },
+    {
+      "repo": "rootwyrm",
+      "title": "show the theme-finale note on phones",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/rootwyrm/pull/113",
+      "mergedAt": "2026-12-21"
+    },
+    {
+      "repo": "rootwyrm",
+      "title": "rename the game to Rootwyrm",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/rootwyrm/pull/112",
+      "mergedAt": "2026-12-21"
+    },
+    {
+      "repo": "app-idea-miner",
+      "title": "extract needs from tool-request and would-pay phrasing",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/app-idea-miner/pull/177",
+      "mergedAt": "2026-12-20"
+    },
+    {
+      "repo": "app-idea-miner",
+      "title": "keyless demand sources from HN comments and Stack Exchange",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/app-idea-miner/pull/176",
+      "mergedAt": "2026-12-20"
+    },
+    {
+      "repo": "skill-mapper",
+      "title": "add privacy policy and terms pages",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/skill-mapper/pull/192",
+      "mergedAt": "2026-12-20"
+    },
+    {
+      "repo": "skill-mapper",
+      "title": "storage slots, progress snapshot and three-way merge",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/skill-mapper/pull/191",
+      "mergedAt": "2026-12-20"
+    },
+    {
+      "repo": "specter",
+      "title": "list Specter in the MCP Registry",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/specter/pull/171",
+      "mergedAt": "2026-12-20"
+    },
+    {
+      "repo": "specter",
+      "title": "register tools with registerTool, read-only hints and structured output",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/specter/pull/169",
+      "mergedAt": "2026-12-20"
+    },
+    {
+      "repo": "multipersonas",
+      "title": "lead the homepage with the free grade",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/multipersonas/pull/314",
+      "mergedAt": "2026-12-19"
+    },
+    {
+      "repo": "mythos",
+      "title": "link Greek hub to interactive family tree",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/mythos/pull/435",
+      "mergedAt": "2026-12-18"
+    },
+    {
+      "repo": "multipersonas",
+      "title": "add ai-readiness command",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/multipersonas/pull/307",
+      "mergedAt": "2026-12-17"
+    },
+    {
+      "repo": "repro-in-a-box",
+      "title": "import external HAR captures as repro bundles",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/repro-in-a-box/pull/136",
+      "mergedAt": "2026-12-17"
+    },
+    {
+      "repo": "accessibility-checker",
+      "title": "add llms.txt for AI search",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/accessibility-checker/pull/136",
+      "mergedAt": "2026-12-16"
+    },
+    {
+      "repo": "color-studio",
+      "title": "add llms.txt for AI search",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/color-studio/pull/139",
+      "mergedAt": "2026-12-16"
+    },
+    {
+      "repo": "consent-compass",
+      "title": "add llms.txt for AI search",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/consent-compass/pull/185",
+      "mergedAt": "2026-12-16"
+    },
+    {
+      "repo": "constellation-events",
+      "title": "add llms.txt for AI search",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/constellation-events/pull/173",
+      "mergedAt": "2026-12-16"
+    },
+    {
+      "repo": "contradict-me",
+      "title": "add llms.txt for AI search",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/contradict-me/pull/193",
+      "mergedAt": "2026-12-16"
+    },
+    {
+      "repo": "critter-vale",
+      "title": "add llms.txt for AI search",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/critter-vale/pull/52",
+      "mergedAt": "2026-12-16"
+    },
+    {
+      "repo": "mcp-server-studio",
+      "title": "add llms.txt for AI search",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/mcp-server-studio/pull/192",
+      "mergedAt": "2026-12-16"
+    },
+    {
+      "repo": "particle-system",
+      "title": "add llms.txt for AI search",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/particle-system/pull/101",
+      "mergedAt": "2026-12-16"
+    },
+    {
+      "repo": "pass-game",
+      "title": "add llms.txt for AI search",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/pass-game/pull/95",
+      "mergedAt": "2026-12-16"
+    },
+    {
+      "repo": "pollyglot",
+      "title": "add llms.txt for AI search",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/pollyglot/pull/150",
+      "mergedAt": "2026-12-16"
+    },
+    {
+      "repo": "rivet",
+      "title": "add llms.txt for AI search",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/rivet/pull/138",
+      "mergedAt": "2026-12-16"
+    },
+    {
+      "repo": "space-travel-website",
+      "title": "add llms.txt for AI search",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/space-travel-website/pull/73",
+      "mergedAt": "2026-12-16"
+    },
+    {
+      "repo": "stepfree",
+      "title": "add llms.txt for AI search",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/stepfree/pull/62",
+      "mergedAt": "2026-12-16"
+    },
+    {
+      "repo": "mythos",
+      "title": "add ten sourced Roman goddesses",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/mythos/pull/430",
+      "mergedAt": "2026-12-14"
+    },
+    {
+      "repo": "elizabethannstein",
+      "title": "show measured Rocket Vitals usage",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/elizabethannstein/pull/257",
+      "mergedAt": "2026-12-13"
+    },
+    {
+      "repo": "encryption-visualizer",
+      "title": "make the triage board interactive",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/encryption-visualizer/pull/154",
+      "mergedAt": "2026-12-13"
+    },
+    {
+      "repo": "encryption-visualizer",
+      "title": "make the forgery hunt a live race",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/encryption-visualizer/pull/153",
+      "mergedAt": "2026-12-13"
+    },
+    {
+      "repo": "stepfree",
+      "title": "store route-alert watches in Postgres instead of Sanity",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/stepfree/pull/60",
+      "mergedAt": "2026-12-13"
+    },
     {
       "repo": "elizabethannstein",
       "title": "design polish pass for work archive, home ledger and case-study actions",
       "type": "feat",
       "url": "https://github.com/forbiddenlink/elizabethannstein/pull/251",
       "mergedAt": "2026-12-08"
-    },
-    {
-      "repo": "elizabethannstein",
-      "title": "add five products, fix counts, home, project and explore pages",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/elizabethannstein/pull/248",
-      "mergedAt": "2026-12-08"
-    },
-    {
-      "repo": "mythos",
-      "title": "sources note on aggregate pages and paginate /facts",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/mythos/pull/409",
-      "mergedAt": "2026-12-08"
-    },
-    {
-      "repo": "mythos",
-      "title": "UTM tags, support line, richer confirmation, postal address",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/mythos/pull/408",
-      "mergedAt": "2026-12-08"
-    },
-    {
-      "repo": "design-spine",
-      "title": "suggest the intended option on an unknown manifest key",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/design-spine/pull/96",
-      "mergedAt": "2026-12-05"
-    },
-    {
-      "repo": "design-spine",
-      "title": "themes.only to capture a single theme",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/design-spine/pull/92",
-      "mergedAt": "2026-12-05"
-    },
-    {
-      "repo": "color-studio",
-      "title": "add Sentry error reporting",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/color-studio/pull/128",
-      "mergedAt": "2026-12-03"
-    },
-    {
-      "repo": "critter-vale",
-      "title": "add Sentry error reporting",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/critter-vale/pull/51",
-      "mergedAt": "2026-12-03"
-    },
-    {
-      "repo": "encryption-visualizer",
-      "title": "add Sentry error reporting",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/encryption-visualizer/pull/125",
-      "mergedAt": "2026-12-03"
-    },
-    {
-      "repo": "ocean-simulator",
-      "title": "add Sentry error reporting",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/ocean-simulator/pull/128",
-      "mergedAt": "2026-12-03"
-    },
-    {
-      "repo": "particle-system",
-      "title": "add Sentry error reporting",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/particle-system/pull/97",
-      "mergedAt": "2026-12-03"
-    },
-    {
-      "repo": "space-travel-website",
-      "title": "add Sentry error reporting",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/space-travel-website/pull/71",
-      "mergedAt": "2026-12-03"
-    },
-    {
-      "repo": "ally",
-      "title": "add MCP Registry metadata for ally-mcp-server",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/ally/pull/128",
-      "mergedAt": "2026-12-02"
-    },
-    {
-      "repo": "bible-atlas",
-      "title": "add llms.txt so AI assistants can cite the site",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/bible-atlas/pull/15",
-      "mergedAt": "2026-12-02"
-    },
-    {
-      "repo": "contradict-me",
-      "title": "legal-pad redesign, real home example, rebuttal scorer",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/contradict-me/pull/180",
-      "mergedAt": "2026-12-02"
-    },
-    {
-      "repo": "encryption-visualizer",
-      "title": "add llms.txt so AI assistants can cite the site",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/encryption-visualizer/pull/123",
-      "mergedAt": "2026-12-02"
-    },
-    {
-      "repo": "gif-my-code",
-      "title": "add GoReleaser pipeline for binary releases",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/gif-my-code/pull/40",
-      "mergedAt": "2026-12-02"
-    },
-    {
-      "repo": "particle-system",
-      "title": "workbench redesign with preset frame strip",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/particle-system/pull/95",
-      "mergedAt": "2026-12-02"
-    },
-    {
-      "repo": "security-trainer",
-      "title": "add llms.txt so AI assistants can cite the site",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/security-trainer/pull/175",
-      "mergedAt": "2026-12-02"
-    },
-    {
-      "repo": "time-slip-search",
-      "title": "add llms.txt so AI assistants can cite the site",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/time-slip-search/pull/170",
-      "mergedAt": "2026-12-02"
-    },
-    {
-      "repo": "apoc-bnb",
-      "title": "fallout-shelter placard redesign with dosimeter plate hero",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/apoc-bnb/pull/131",
-      "mergedAt": "2026-12-01"
-    },
-    {
-      "repo": "briarwake",
-      "title": "arcade cabinet frame, scoring card, tappable phone menu",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/briarwake/pull/102",
-      "mergedAt": "2026-12-01"
-    },
-    {
-      "repo": "codecraft-dev",
-      "title": "Build Docket with live section drawing and per-objective checks",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/codecraft-dev/pull/176",
-      "mergedAt": "2026-12-01"
-    },
-    {
-      "repo": "rivet",
-      "title": "rivet glyphs and leader lines for line-pinned findings",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/rivet/pull/137",
-      "mergedAt": "2026-12-01"
-    },
-    {
-      "repo": "space-travel-website",
-      "title": "departure board home, flat top bar, Saira type, 24px tap targets",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/space-travel-website/pull/70",
-      "mergedAt": "2026-12-01"
-    },
-    {
-      "repo": "stancestream",
-      "title": "scoreboard and scrubbable stance rope",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/stancestream/pull/202",
-      "mergedAt": "2026-12-01"
-    },
-    {
-      "repo": "stepfree",
-      "title": "real outage-feed freshness chip, example-trip label, 390px ask bar fix",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/stepfree/pull/53",
-      "mergedAt": "2026-12-01"
-    },
-    {
-      "repo": "bible-atlas",
-      "title": "crawlable /place/[slug] pages and full sitemap",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/bible-atlas/pull/13",
-      "mergedAt": "2026-11-30"
-    },
-    {
-      "repo": "critter-vale",
-      "title": "shareable critter holo card",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/critter-vale/pull/45",
-      "mergedAt": "2026-11-30"
-    },
-    {
-      "repo": "pass-game",
-      "title": "shareable result links with per-result og image",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/pass-game/pull/84",
-      "mergedAt": "2026-11-30"
-    },
-    {
-      "repo": "repro-in-a-box",
-      "title": "add repro mcp command and MCP Registry server.json",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/repro-in-a-box/pull/128",
-      "mergedAt": "2026-11-30"
-    },
-    {
-      "repo": "security-trainer",
-      "title": "prerender per-route HTML for public routes",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/security-trainer/pull/170",
-      "mergedAt": "2026-11-30"
-    },
-    {
-      "repo": "time-slip-search",
-      "title": "crawlable per-date pages and date sitemap entries",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/time-slip-search/pull/158",
-      "mergedAt": "2026-11-30"
-    },
-    {
-      "repo": "multipersonas",
-      "title": "sellable persona output + persona validity and grade integrity (rebased onto main)",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/multipersonas/pull/271",
-      "mergedAt": "2026-11-28"
-    },
-    {
-      "repo": "multipersonas",
-      "title": "close three benchmark misses vs Pa11y",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/multipersonas/pull/269",
-      "mergedAt": "2026-11-28"
-    },
-    {
-      "repo": "briarwake",
-      "title": "phone layout with full-width play area and score strip",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/briarwake/pull/95",
-      "mergedAt": "2026-11-27"
     }
   ]
 }
