@@ -163,4 +163,39 @@ export const CASE_STUDIES: ReadonlyMap<string, readonly CaseStudySection[]> = ne
       },
     ],
   ],
+  [
+    'cereal-tasting',
+    [
+      {
+        heading: 'What it is',
+        paragraphs: [
+          'The Sommelier’s Spoon treats breakfast cereal like fine wine. It has a cellar of 15 vintage cereals with tasting notes, a milk pairing calculator, a quiz that matches you to a cereal, a printable certificate, and a tasting-flight cart narrated by a fictional sommelier, Jacques Flakémont.',
+          'It is a joke. The point was to build the joke with the same care as a real product.',
+        ],
+      },
+      {
+        heading: 'The joke only works if the craft is real',
+        paragraphs: [
+          'Satire falls flat when the site looks cheap, so the luxury had to be convincing: a noir palette, editorial type, a market ticker, and copy delivered with a straight face. Every cereal, milk and toast message is written in the same voice.',
+          'The interactions carry the bit. Adding a cereal to the flight pours milk across the screen, and a toast reports Jacques’s reaction.',
+        ],
+      },
+      {
+        heading: 'Small app, real engineering',
+        paragraphs: [
+          'It is a single-page React app, which normally means crawlers and link previews see an empty page. A build step writes a static HTML file for each route with its own title and description, so each page can be found and shared on its own.',
+          'Quiz results live in the URL, so a result can be shared and opened straight to the answer. The certificate is drawn on a canvas and downloads as a PNG.',
+        ],
+      },
+      {
+        heading: 'Decisions I’d make again',
+        paragraphs: [],
+        bullets: [
+          'Respect reduced-motion settings everywhere, even on a site built around animation.',
+          'Hold text to 4.5:1 contrast. The translucent gold-on-black look first failed it, and I raised the opacity until it passed.',
+          'Put state people want to share, like a quiz result, in the URL instead of in memory.',
+        ],
+      },
+    ],
+  ],
 ])
