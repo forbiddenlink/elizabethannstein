@@ -1731,18 +1731,22 @@ export const galaxies: Galaxy[] = [
         description:
           "The Sommelier's Spoon: a satirical cereal tasting site that treats breakfast like fine wine. It has 15 vintage cereals, milk pairings, a quiz, printable certificates and a mock tasting flight cart.",
         role: 'Creator',
-        tags: ['React', 'Database'],
+        tags: ['React 19', 'TypeScript', 'Vite', 'Accessibility'],
         color: '#FFB800',
         brightness: 1.1,
         size: 'small',
         galaxy: 'experimental',
-        links: { live: 'https://cereal-tasting.vercel.app' },
+        links: {
+          live: 'https://cereal-tasting.vercel.app',
+          github: 'https://github.com/forbiddenlink/cereal-tasting',
+        },
         featured: false,
-        dateRange: '2025',
-        challenge: 'Turn a silly idea into something polished.',
+        dateRange: '2026',
+        challenge: 'Commit to a joke hard enough that it reads as a real luxury brand.',
         solution:
-          'A React app with a noir-nostalgia look and a lot of commentary from Jacques Flakémont.',
-        impact: 'Live at cereal-tasting.vercel.app.',
+          'A noir-nostalgia React app with a tasting-flight cart, a milk pairing calculator, a quiz with shareable results and a certificate drawn on canvas.',
+        impact:
+          'Every route ships as its own prerendered page, motion respects reduced-motion settings, and text meets 4.5:1 contrast.',
       },
       {
         id: 'competitor-stalker',
