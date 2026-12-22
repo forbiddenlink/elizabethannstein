@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.15.0](https://github.com/forbiddenlink/elizabethannstein/compare/v1.14.3...v1.15.0) (2026-12-22)
+
+
+### Features
+
+* **portfolio:** give Cereal Tasting a real case study ([#270](https://github.com/forbiddenlink/elizabethannstein/issues/270)) ([d75f31f](https://github.com/forbiddenlink/elizabethannstein/commit/d75f31fda1777dc2a1eeab5863627beb10a36720))
+
+
+### Bug Fixes
+
+* **deps:** move parse5 to 8.1.1 for GHSA-wp8c-jm64-5g84 ([#273](https://github.com/forbiddenlink/elizabethannstein/issues/273)) ([26786c9](https://github.com/forbiddenlink/elizabethannstein/commit/26786c92949f84dcccee1ee9ddb32358a3ad8f85))
+
 ## [1.14.3](https://github.com/forbiddenlink/elizabethannstein/compare/v1.14.2...v1.14.3) (2026-12-18)
 
 
