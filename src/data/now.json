@@ -1,7 +1,77 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-23",
   "source": "merged pull requests on github.com/forbiddenlink",
   "entries": [
+    {
+      "repo": "ocean-simulator",
+      "title": "opt-in scaffold and test harness",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/ocean-simulator/pull/139",
+      "mergedAt": "2026-12-23"
+    },
+    {
+      "repo": "app-idea-miner",
+      "title": "record LLM extractions to a trace file for hand review",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/app-idea-miner/pull/190",
+      "mergedAt": "2026-12-22"
+    },
+    {
+      "repo": "constellation-events",
+      "title": "email sky alerts for aurora and ISS passes",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/constellation-events/pull/186",
+      "mergedAt": "2026-12-22"
+    },
+    {
+      "repo": "design-spine",
+      "title": "open the report in the browser from the summary",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/design-spine/pull/151",
+      "mergedAt": "2026-12-22"
+    },
+    {
+      "repo": "design-spine",
+      "title": "fail on small local changes, and stop tab bars hiding content",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/design-spine/pull/150",
+      "mergedAt": "2026-12-22"
+    },
+    {
+      "repo": "encryption-visualizer",
+      "title": "add the Secret Machine, a key exchange two people can crank",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/encryption-visualizer/pull/168",
+      "mergedAt": "2026-12-22"
+    },
+    {
+      "repo": "encryption-visualizer",
+      "title": "let learners work through AES and RSA, and correct lesson facts",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/encryption-visualizer/pull/165",
+      "mergedAt": "2026-12-22"
+    },
+    {
+      "repo": "mythos",
+      "title": "add Myth Map, a daily game of placing myths on a map",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/mythos/pull/445",
+      "mergedAt": "2026-12-22"
+    },
+    {
+      "repo": "stepfree",
+      "title": "map how far a rider can go without stairs",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/stepfree/pull/70",
+      "mergedAt": "2026-12-22"
+    },
+    {
+      "repo": "ocean-simulator",
+      "title": "lighter forest on touch devices",
+      "type": "perf",
+      "url": "https://github.com/forbiddenlink/ocean-simulator/pull/142",
+      "mergedAt": "2026-12-22"
+    },
     {
       "repo": "apoc-bnb",
       "title": "lean harder into the Airbnb parody",
@@ -17,17 +87,52 @@
       "mergedAt": "2026-12-21"
     },
     {
-      "repo": "design-spine",
-      "title": "capture in Firefox and WebKit",
+      "repo": "codecraft-dev",
+      "title": "render colony buildings from a glTF kit",
       "type": "feat",
-      "url": "https://github.com/forbiddenlink/design-spine/pull/136",
+      "url": "https://github.com/forbiddenlink/codecraft-dev/pull/200",
       "mergedAt": "2026-12-21"
     },
     {
-      "repo": "design-spine",
-      "title": "shard capture across CI matrix jobs and merge the results",
+      "repo": "constellation-events",
+      "title": "password reset, email verification, privacy and Trigger.dev cleanup",
       "type": "feat",
-      "url": "https://github.com/forbiddenlink/design-spine/pull/135",
+      "url": "https://github.com/forbiddenlink/constellation-events/pull/184",
+      "mergedAt": "2026-12-21"
+    },
+    {
+      "repo": "contradict-me",
+      "title": "count chat_sent per upstream call",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/contradict-me/pull/201",
+      "mergedAt": "2026-12-21"
+    },
+    {
+      "repo": "craft-audit",
+      "title": "deeper template, module, MCP and advisory analysis; GitHub Action and Docker image",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/craft-audit/pull/151",
+      "mergedAt": "2026-12-21"
+    },
+    {
+      "repo": "critter-vale",
+      "title": "give the overworld a painted, dreamlike look to match the critters",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/critter-vale/pull/61",
+      "mergedAt": "2026-12-21"
+    },
+    {
+      "repo": "critter-vale",
+      "title": "show where to go next and make calmed shrines change the world",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/critter-vale/pull/57",
+      "mergedAt": "2026-12-21"
+    },
+    {
+      "repo": "elizabethannstein",
+      "title": "give Cereal Tasting a real case study",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/elizabethannstein/pull/270",
       "mergedAt": "2026-12-21"
     },
     {
@@ -45,17 +150,24 @@
       "mergedAt": "2026-12-21"
     },
     {
+      "repo": "space-travel-website",
+      "title": "draggable 3D models over the technology JPGs",
+      "type": "feat",
+      "url": "https://github.com/forbiddenlink/space-travel-website/pull/74",
+      "mergedAt": "2026-12-21"
+    },
+    {
+      "repo": "codecraft-dev",
+      "title": "precompile kit shaders before the first placement",
+      "type": "perf",
+      "url": "https://github.com/forbiddenlink/codecraft-dev/pull/202",
+      "mergedAt": "2026-12-21"
+    },
+    {
       "repo": "app-idea-miner",
       "title": "extract needs from tool-request and would-pay phrasing",
       "type": "feat",
       "url": "https://github.com/forbiddenlink/app-idea-miner/pull/177",
-      "mergedAt": "2026-12-20"
-    },
-    {
-      "repo": "app-idea-miner",
-      "title": "keyless demand sources from HN comments and Stack Exchange",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/app-idea-miner/pull/176",
       "mergedAt": "2026-12-20"
     },
     {
@@ -115,122 +227,10 @@
       "mergedAt": "2026-12-17"
     },
     {
-      "repo": "accessibility-checker",
-      "title": "add llms.txt for AI search",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/accessibility-checker/pull/136",
-      "mergedAt": "2026-12-16"
-    },
-    {
-      "repo": "color-studio",
-      "title": "add llms.txt for AI search",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/color-studio/pull/139",
-      "mergedAt": "2026-12-16"
-    },
-    {
-      "repo": "consent-compass",
-      "title": "add llms.txt for AI search",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/consent-compass/pull/185",
-      "mergedAt": "2026-12-16"
-    },
-    {
-      "repo": "constellation-events",
-      "title": "add llms.txt for AI search",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/constellation-events/pull/173",
-      "mergedAt": "2026-12-16"
-    },
-    {
-      "repo": "contradict-me",
-      "title": "add llms.txt for AI search",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/contradict-me/pull/193",
-      "mergedAt": "2026-12-16"
-    },
-    {
-      "repo": "critter-vale",
-      "title": "add llms.txt for AI search",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/critter-vale/pull/52",
-      "mergedAt": "2026-12-16"
-    },
-    {
-      "repo": "mcp-server-studio",
-      "title": "add llms.txt for AI search",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/mcp-server-studio/pull/192",
-      "mergedAt": "2026-12-16"
-    },
-    {
-      "repo": "particle-system",
-      "title": "add llms.txt for AI search",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/particle-system/pull/101",
-      "mergedAt": "2026-12-16"
-    },
-    {
-      "repo": "pass-game",
-      "title": "add llms.txt for AI search",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/pass-game/pull/95",
-      "mergedAt": "2026-12-16"
-    },
-    {
-      "repo": "pollyglot",
-      "title": "add llms.txt for AI search",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/pollyglot/pull/150",
-      "mergedAt": "2026-12-16"
-    },
-    {
-      "repo": "rivet",
-      "title": "add llms.txt for AI search",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/rivet/pull/138",
-      "mergedAt": "2026-12-16"
-    },
-    {
-      "repo": "space-travel-website",
-      "title": "add llms.txt for AI search",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/space-travel-website/pull/73",
-      "mergedAt": "2026-12-16"
-    },
-    {
-      "repo": "stepfree",
-      "title": "add llms.txt for AI search",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/stepfree/pull/62",
-      "mergedAt": "2026-12-16"
-    },
-    {
-      "repo": "mythos",
-      "title": "add ten sourced Roman goddesses",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/mythos/pull/430",
-      "mergedAt": "2026-12-14"
-    },
-    {
       "repo": "elizabethannstein",
       "title": "show measured Rocket Vitals usage",
       "type": "feat",
       "url": "https://github.com/forbiddenlink/elizabethannstein/pull/257",
-      "mergedAt": "2026-12-13"
-    },
-    {
-      "repo": "encryption-visualizer",
-      "title": "make the triage board interactive",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/encryption-visualizer/pull/154",
-      "mergedAt": "2026-12-13"
-    },
-    {
-      "repo": "encryption-visualizer",
-      "title": "make the forgery hunt a live race",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/encryption-visualizer/pull/153",
       "mergedAt": "2026-12-13"
     },
     {
@@ -239,13 +239,6 @@
       "type": "feat",
       "url": "https://github.com/forbiddenlink/stepfree/pull/60",
       "mergedAt": "2026-12-13"
-    },
-    {
-      "repo": "elizabethannstein",
-      "title": "design polish pass for work archive, home ledger and case-study actions",
-      "type": "feat",
-      "url": "https://github.com/forbiddenlink/elizabethannstein/pull/251",
-      "mergedAt": "2026-12-08"
     }
   ]
 }

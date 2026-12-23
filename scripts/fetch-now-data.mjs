@@ -17,6 +17,8 @@ const KEEP_TYPE = /^(feat|perf)(\([^)]*\))?!?: /
 const DROP_SCOPE = /^(feat|perf)\((deps|deps-dev|dependabot|security-deps)\)/
 // Titles that read as a confession on a public page. Matched case-insensitively.
 const DROP_WORDS = /\b(fake|fabricated|unbacked|claims?|personal email|literally)\b|personal email/i
+// The same housekeeping change shipped to many repos at once, which filled a third of the list.
+const DROP_ROLLOUT = /^add llms\.txt\b/i
 
 const gh = (args) => JSON.parse(execFileSync('gh', args, { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }))
 
@@ -39,6 +41,7 @@ const perRepo = new Map()
 const entries = prs
   .filter((p) => publicRepos.has(p.repository.name))
   .filter((p) => KEEP_TYPE.test(p.title) && !DROP_SCOPE.test(p.title) && !DROP_WORDS.test(p.title))
+  .filter((p) => !DROP_ROLLOUT.test(p.title.replace(KEEP_TYPE, '')))
   .map((p) => ({
     repo: p.repository.name,
     title: p.title.replace(KEEP_TYPE, '').trim(),
