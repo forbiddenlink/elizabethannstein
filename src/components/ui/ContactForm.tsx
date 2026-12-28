@@ -230,7 +230,7 @@ export function ContactForm() {
               message.length > MAX_MESSAGE_LENGTH * 0.9 ? styles.countWarn : ''
             }`}
           >
-            {message.length.toLocaleString()} / {MAX_MESSAGE_LENGTH.toLocaleString()}
+            {message.length.toLocaleString('en-US')} / {MAX_MESSAGE_LENGTH.toLocaleString('en-US')}
           </span>
         </div>
       </div>

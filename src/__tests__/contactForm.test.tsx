@@ -52,4 +52,16 @@ describe('ContactForm validation', () => {
     fireEvent.change(name, { target: { value: 'Test User' } })
     expect(name.getAttribute('aria-invalid')).toBeNull()
   })
+
+  it('formats the character count the same way in every browser locale', () => {
+    const format = Number.prototype.toLocaleString
+    vi.spyOn(Number.prototype, 'toLocaleString').mockImplementation(function (
+      this: number,
+      locales?: Intl.LocalesArgument
+    ) {
+      return format.call(this, locales ?? 'de-DE')
+    })
+    render(<ContactForm />)
+    expect(screen.getByText('0 / 5,000')).toBeTruthy()
+  })
 })
