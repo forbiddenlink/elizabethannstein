@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.1](https://github.com/forbiddenlink/elizabethannstein/compare/v1.15.0...v1.15.1) (2026-12-28)
+
+
+### Bug Fixes
+
+* format numbers the same on the server and in every browser ([#276](https://github.com/forbiddenlink/elizabethannstein/issues/276)) ([aeb40b4](https://github.com/forbiddenlink/elizabethannstein/commit/aeb40b4b03ebee49f6644676b64f85c6b37db00d))
+
 ## [1.15.0](https://github.com/forbiddenlink/elizabethannstein/compare/v1.14.3...v1.15.0) (2026-12-22)
 
 
