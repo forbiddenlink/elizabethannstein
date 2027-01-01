@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.3](https://github.com/forbiddenlink/elizabethannstein/compare/v1.15.2...v1.15.3) (2027-01-01)
+
+
+### Bug Fixes
+
+* stop the footer year breaking page hydration ([#283](https://github.com/forbiddenlink/elizabethannstein/issues/283)) ([ab41450](https://github.com/forbiddenlink/elizabethannstein/commit/ab414500f1fca864d3edde939c9c22a46f88c7ca))
+
 ## [1.15.2](https://github.com/forbiddenlink/elizabethannstein/compare/v1.15.1...v1.15.2) (2027-01-01)
 
 
