@@ -74,7 +74,9 @@ export function SiteFooter() {
             </ul>
           </div>
         </div>
-        <p className={styles.copy}>&copy; {year} Elizabeth Stein</p>
+        <p className={styles.copy} suppressHydrationWarning>
+          &copy; {year} Elizabeth Stein
+        </p>
       </div>
     </footer>
   )
