@@ -64,7 +64,7 @@
   "devDependencies": {
     "@argos-ci/playwright": "7.10.5",
     "@axe-core/playwright": "4.14.1",
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.12",
     "@eslint/eslintrc": "3.3.7",
     "@next/bundle-analyzer": "16.5.3",
     "@oxlint/plugins": "1.99.0",
