@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.4](https://github.com/forbiddenlink/elizabethannstein/compare/v1.15.3...v1.15.4) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** raise stale security override floors ([#285](https://github.com/forbiddenlink/elizabethannstein/issues/285)) ([162371f](https://github.com/forbiddenlink/elizabethannstein/commit/162371f30354697335a5f38bafe23b19779a8b12))
+
 ## [1.15.3](https://github.com/forbiddenlink/elizabethannstein/compare/v1.15.2...v1.15.3) (2027-01-01)
 
 
